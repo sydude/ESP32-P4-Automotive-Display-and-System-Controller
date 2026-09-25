@@ -495,6 +495,27 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "12v_PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "24v_PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -582,12 +603,36 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -597,13 +642,13 @@
       "dashed_lines_dash_length_ratio": 12.0,
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
-      "default_text_size": 50.0,
+      "default_text_size": 30.0,
       "field_names": [],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
-      "intersheets_ref_show": false,
+      "intersheets_ref_show": true,
       "intersheets_ref_suffix": "",
       "junction_size_choice": 3,
       "label_size_ratio": 0.375,
@@ -632,25 +677,13 @@
         "uuid": "95ed5eda-07d0-4bd1-9d8d-498592ee8d01"
       }
     ],
-    "used_designators": "",
+    "used_designators": "PWR101,PWR201,PWR301,PWR501,PWR601,U201,U301,U501-502,U601-608,U701,U801-803,U901-902,TP103,TP201-202,TP301-302,TP501-504,TP601-607,TP801-805,TP901-905,TP1001-1006,F201,R201-206,R301-309,R501-512,R601-611,R701-706,R801-804,R901-910,R1001-1007,J201,J501,J701-702,J801,J901,J1001-1003,Q201-202,Q301-304,Q801,C201-207,C301-313,C501-514,C601-607,C801-803,C901-908,FB901,D201,D301-302,D601-602,D901,D1001-1002,L201,L301,L501,L901",
     "variants": []
   },
   "sheets": [
     [
       "95ed5eda-07d0-4bd1-9d8d-498592ee8d01",
       "Root"
-    ],
-    [
-      "0aa64499-036f-4e58-839e-bda6729b9e69",
-      "Power"
-    ],
-    [
-      "92348f9c-be44-4f69-b932-3fc1928beb39",
-      "Display Power & Backlight"
-    ],
-    [
-      "5545efcd-a813-483a-b788-a1701266a8d4",
-      "Interfaces & Nano"
     ]
   ],
   "text_variables": {},
