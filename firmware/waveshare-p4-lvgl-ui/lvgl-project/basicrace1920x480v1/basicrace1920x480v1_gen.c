@@ -115,6 +115,14 @@ const void * svt_switch_3_off = NULL;
 extern const void * svt_switch_3_off_data;
 const void * svt_switch_4_off = NULL;
 extern const void * svt_switch_4_off_data;
+const void * rotary_plate = NULL;
+extern const void * rotary_plate_data;
+const void * yellow_haltech_knob = NULL;
+extern const void * yellow_haltech_knob_data;
+const void * red_haltech_knob = NULL;
+extern const void * red_haltech_knob_data;
+const void * black_haltech_knob = NULL;
+extern const void * black_haltech_knob_data;
 
 /*----------------
  * Global styles
@@ -137,6 +145,9 @@ lv_subject_t * amber_lights_on;
 lv_subject_t * wide_lights_on;
 lv_subject_t * rear_lights_on;
 lv_subject_t * seat_eject_true;
+lv_subject_t * haltech_rotary_1_angle;
+lv_subject_t * haltech_rotary_2_angle;
+lv_subject_t * haltech_rotary_3_angle;
 
 /**********************
  *      MACROS
@@ -298,6 +309,22 @@ void basicrace1920x480v1_init_gen(const char * asset_path)
         if (!svt_switch_4_off) {
             svt_switch_4_off = &svt_switch_4_off_data;
         }
+        /* rotary_plate */
+        if (!rotary_plate) {
+            rotary_plate = &rotary_plate_data;
+        }
+        /* yellow_haltech_knob */
+        if (!yellow_haltech_knob) {
+            yellow_haltech_knob = &yellow_haltech_knob_data;
+        }
+        /* red_haltech_knob */
+        if (!red_haltech_knob) {
+            red_haltech_knob = &red_haltech_knob_data;
+        }
+        /* black_haltech_knob */
+        if (!black_haltech_knob) {
+            black_haltech_knob = &black_haltech_knob_data;
+        }
     }
     #endif
 
@@ -351,6 +378,12 @@ void basicrace1920x480v1_init_gen(const char * asset_path)
     lv_subject_set_int(rear_lights_on, 0);
     seat_eject_true = lv_subject_create(LV_SUBJECT_TYPE_INT);
     lv_subject_set_int(seat_eject_true, 0);
+    haltech_rotary_1_angle = lv_subject_create(LV_SUBJECT_TYPE_INT);
+    lv_subject_set_int(haltech_rotary_1_angle, 0);
+    haltech_rotary_2_angle = lv_subject_create(LV_SUBJECT_TYPE_INT);
+    lv_subject_set_int(haltech_rotary_2_angle, 0);
+    haltech_rotary_3_angle = lv_subject_create(LV_SUBJECT_TYPE_INT);
+    lv_subject_set_int(haltech_rotary_3_angle, 0);
 
     /*----------------
      * Translations
@@ -391,6 +424,9 @@ void basicrace1920x480v1_init_gen(const char * asset_path)
     lv_xml_register_subject(NULL, "wide_lights_on", wide_lights_on);
     lv_xml_register_subject(NULL, "rear_lights_on", rear_lights_on);
     lv_xml_register_subject(NULL, "seat_eject_true", seat_eject_true);
+    lv_xml_register_subject(NULL, "haltech_rotary_1_angle", haltech_rotary_1_angle);
+    lv_xml_register_subject(NULL, "haltech_rotary_2_angle", haltech_rotary_2_angle);
+    lv_xml_register_subject(NULL, "haltech_rotary_3_angle", haltech_rotary_3_angle);
 
     /* Register callbacks */
 
@@ -419,6 +455,10 @@ void basicrace1920x480v1_init_gen(const char * asset_path)
     lv_xml_register_image(NULL, "svt_switch_2_off", svt_switch_2_off);
     lv_xml_register_image(NULL, "svt_switch_3_off", svt_switch_3_off);
     lv_xml_register_image(NULL, "svt_switch_4_off", svt_switch_4_off);
+    lv_xml_register_image(NULL, "rotary_plate", rotary_plate);
+    lv_xml_register_image(NULL, "yellow_haltech_knob", yellow_haltech_knob);
+    lv_xml_register_image(NULL, "red_haltech_knob", red_haltech_knob);
+    lv_xml_register_image(NULL, "black_haltech_knob", black_haltech_knob);
 #endif
 
 #if !defined(LV_USE_XML) || LV_USE_XML == 0

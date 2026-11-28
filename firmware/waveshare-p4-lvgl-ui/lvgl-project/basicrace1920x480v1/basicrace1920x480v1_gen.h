@@ -131,6 +131,10 @@ extern const void * svt_switch_1_off;
 extern const void * svt_switch_2_off;
 extern const void * svt_switch_3_off;
 extern const void * svt_switch_4_off;
+extern const void * rotary_plate;
+extern const void * yellow_haltech_knob;
+extern const void * red_haltech_knob;
+extern const void * black_haltech_knob;
 
 /*----------------
  * Subjects
@@ -141,6 +145,9 @@ extern lv_subject_t * amber_lights_on;
 extern lv_subject_t * wide_lights_on;
 extern lv_subject_t * rear_lights_on;
 extern lv_subject_t * seat_eject_true;
+extern lv_subject_t * haltech_rotary_1_angle;
+extern lv_subject_t * haltech_rotary_2_angle;
+extern lv_subject_t * haltech_rotary_3_angle;
 
 /**********************
  * GLOBAL PROTOTYPES
@@ -169,6 +176,7 @@ void basicrace1920x480v1_init_gen(const char * asset_path);
  **********************/
 
 /*Include all the widgets, components and screens of this library*/
+#include "screens/screen_bronco/screen_bronco_gen.h"
 #include "screens/screen_main/screen_main_gen.h"
 #include "screens/startup_screen/startup_screen_gen.h"
 

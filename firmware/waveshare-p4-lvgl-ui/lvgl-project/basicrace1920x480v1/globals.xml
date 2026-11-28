@@ -13,6 +13,10 @@
 		<int name="wide_lights_on" value="0" />
 		<int name="rear_lights_on" value="0" />
 		<int name="seat_eject_true" value="0" />
+
+		<int name="haltech_rotary_1_angle" value="0" />
+		<int name="haltech_rotary_2_angle" value="0" />
+		<int name="haltech_rotary_3_angle" value="0" />
 	</subjects>
 
 	<images>
@@ -106,6 +110,26 @@
 			name="svt_switch_4_off"
 			src_path="images/svt_switch/svt_switch_4_off.png"
 			color_format="rgb888"
+		/>
+		<data
+			name="rotary_plate"
+			src_path="images/rotary_switches/switch_plate.png"
+			color_format="argb8888"
+		/>
+		<data
+			name="yellow_haltech_knob"
+			src_path="images/rotary_switches/yellow_knob.png"
+			color_format="argb8888"
+		/>
+		<data
+			name="red_haltech_knob"
+			src_path="images/rotary_switches/red_knob.png"
+			color_format="argb8888"
+		/>
+		<data
+			name="black_haltech_knob"
+			src_path="images/rotary_switches/black_knob.png"
+			color_format="argb8888"
 		/>
 	</images>
 
