@@ -9,13 +9,1071 @@
 		(rev "Raptor REV1")
 	)
 	(lib_symbols
-		(symbol "P4-Power-and-Functions-Aux-Board:AssemblyItem" (pin_names (hide yes)) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no)
- (property "Reference" "M" (at 0 2.54 0) (effects (font (size 1 1)))) (property "Value" "AssemblyItem" (at 0 0 0) (effects (font (size 1 1))))
- (symbol "AssemblyItem_0_1" (rectangle (start -18 4.2) (end 18 -2) (stroke (width 0.23) (type default)) (fill (type background)))))
-		(symbol "P4-Power-and-Functions-Aux-Board:ModemStandoff" (pin_names (hide yes)) (pin_numbers (hide yes)) (exclude_from_sim yes) (in_bom yes) (on_board yes) (in_pos_files yes)
- (property "Reference" "H" (at 0 6.35 0) (effects (font (size 1 1)))) (property "Value" "ModemStandoff" (at 0 3.81 0) (effects (font (size 1 1))))
- (symbol "ModemStandoff_0_1" (circle (center 0 1.27) (radius 1.27) (stroke (width 0.7) (type default)) (fill (type none))))
- (symbol "ModemStandoff_1_1" (pin passive line (at 0 -2.54 90) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))))
+		(symbol "Connector:Bus_PCI_Express_Mini"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -16.51 31.75 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Bus_PCI_Express_Mini"
+				(at 22.86 31.75 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -3.81 -29.21 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mini-PCI Express bus connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mini pcie"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*PCI*Express*Mini*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Bus_PCI_Express_Mini_0_1"
+				(rectangle
+					(start -15.24 30.48)
+					(end 15.24 -27.94)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Bus_PCI_Express_Mini_1_1"
+				(pin open_collector line
+					(at -17.78 -17.78 0)
+					(length 2.54)
+					(name "~{WAKE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 33.02 270)
+					(length 2.54)
+					(name "+3V3AUX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 10.16 180)
+					(length 2.54)
+					(name "COEX1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "COEX2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 33.02 270)
+					(length 2.54)
+					(name "+1V5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -17.78 -20.32 0)
+					(length 2.54)
+					(name "~{CLKREQ}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 17.78 -12.7 180)
+					(length 2.54)
+					(name "UIM_PWR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -15.24 180)
+					(length 2.54)
+					(name "UIM_DATA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -5.08 0)
+					(length 2.54)
+					(name "REFCLK-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -17.78 180)
+					(length 2.54)
+					(name "UIM_CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "REFCLK+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -20.32 180)
+					(length 2.54)
+					(name "~{UIM_RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 17.78 -10.16 180)
+					(length 2.54)
+					(name "UIM_VPP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -25.4 180)
+					(length 2.54)
+					(name "UIM_C8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -22.86 180)
+					(length 2.54)
+					(name "UIM_C4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -22.86 0)
+					(length 2.54)
+					(name "~{W_DISABLE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -25.4 0)
+					(length 2.54)
+					(name "~{PERST}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "PERn0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 33.02 270)
+					(length 2.54)
+					(name "+3V3AUX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "PERp0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 33.02 270)
+					(length 2.54)
+					(name "+1V5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -12.7 0)
+					(length 2.54)
+					(name "SMB_CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 2.54)
+					(name "PETn0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -10.16 0)
+					(length 2.54)
+					(name "SMB_DATA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 10.16 0)
+					(length 2.54)
+					(name "PETp0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 15.24 0)
+					(length 2.54)
+					(name "USB_D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 17.78 0)
+					(length 2.54)
+					(name "USB_D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 33.02 270)
+					(length 2.54)
+					(name "+3V3AUX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 33.02 270)
+					(length 2.54)
+					(name "+3V3AUX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 17.78 15.24 180)
+					(length 2.54)
+					(name "~{LED_WWAN}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 17.78 17.78 180)
+					(length 2.54)
+					(name "~{LED_WLAN}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 2.54 180)
+					(length 2.54)
+					(name "Reserved"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 17.78 20.32 180)
+					(length 2.54)
+					(name "~{LED_WPAN}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 2.54)
+					(name "Reserved"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 33.02 270)
+					(length 2.54)
+					(name "+1V5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -2.54 180)
+					(length 2.54)
+					(name "Reserved"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -5.08 180)
+					(length 2.54)
+					(name "Reserved"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 33.02 270)
+					(length 2.54)
+					(name "+3V3AUX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -30.48 90)
+					(length 2.54)
+					(name "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -617,6 +1675,83 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "P4-Power-and-Functions-Aux-Board:AssemblyItem"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "AssemblyItem"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AssemblyItem_0_1"
+				(rectangle
+					(start -18 4.2)
+					(end 18 -2)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type background)
 					)
 				)
 			)
@@ -2503,6 +3638,106 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "P4-Power-and-Functions-Aux-Board:ModemStandoff"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "ModemStandoff"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ModemStandoff_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 0.7)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ModemStandoff_1_1"
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1 1)
@@ -4423,6 +5658,29 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 71.12 175.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "bc11381c-8ad1-5e6b-a1ec-883a29d42a47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 65.4743 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "CARD_SWITCH"
 		(shape bidirectional)
 		(at 323.85 220.98 180)
@@ -4838,6 +6096,241 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Bus_PCI_Express_Mini")
+		(at 491.49 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c910eab-92f7-4ef0-a61c-258022ef421f")
+		(property "Reference" "J2"
+			(at 496.1733 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Bus_PCI_Express_Mini"
+			(at 496.1733 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PCBEdge:BUS_PCI_Express_Mini_Full"
+			(at 491.49 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 487.68 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mini-PCI Express bus connector"
+			(at 491.49 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "36"
+			(uuid "21cc0675-eb04-4c2b-ba3c-ca519e0baf46")
+		)
+		(pin "35"
+			(uuid "803c719b-620c-4cd2-bc41-e12ce61d3d71")
+		)
+		(pin "38"
+			(uuid "40537468-5fec-4d3e-a06f-23e314cc411e")
+		)
+		(pin "37"
+			(uuid "303dd854-d035-4287-87b7-d40e9cd69a88")
+		)
+		(pin "1"
+			(uuid "c5132156-d6ae-424c-beb2-4d84ba89eff1")
+		)
+		(pin "10"
+			(uuid "717a7f6b-a5cc-4a72-83e0-795ffb7fe64c")
+		)
+		(pin "13"
+			(uuid "ac71870c-1fd5-4318-8166-b9b6e43b41e0")
+		)
+		(pin "8"
+			(uuid "25d97d79-5012-4141-8250-71c54d186c8e")
+		)
+		(pin "6"
+			(uuid "c67975a8-9de9-466b-a728-5bbd44c93d15")
+		)
+		(pin "11"
+			(uuid "417cbfc0-d26f-4924-be23-718238966d41")
+		)
+		(pin "3"
+			(uuid "ce8c519f-6856-4bf7-a3e3-89a6c0d2481d")
+		)
+		(pin "4"
+			(uuid "ba70567f-e41b-43ec-a1af-19bb83a8296d")
+		)
+		(pin "2"
+			(uuid "d92db1f9-cb6c-4f6b-a126-a497e125bc4e")
+		)
+		(pin "12"
+			(uuid "a27e1992-9f1a-4521-920b-cddea24aa4ec")
+		)
+		(pin "9"
+			(uuid "7ac3e3c4-b374-4fb2-ba76-4821c0e272d9")
+		)
+		(pin "5"
+			(uuid "e4502638-4433-4d57-a4a6-5e50dde936dd")
+		)
+		(pin "7"
+			(uuid "e4d983a9-abf3-44d2-8ed9-7ba746f5067f")
+		)
+		(pin "14"
+			(uuid "7313a6b0-a4f4-45ed-9b4c-4a69061dc232")
+		)
+		(pin "16"
+			(uuid "9365942f-9399-4d8f-8ccd-06976183c902")
+		)
+		(pin "17"
+			(uuid "84c4ce0c-afbc-4a51-a17d-b0355912e8e6")
+		)
+		(pin "18"
+			(uuid "0c678403-e899-422b-974f-f2461336bf49")
+		)
+		(pin "15"
+			(uuid "c098b965-b026-41fd-8762-27f54b8b25b8")
+		)
+		(pin "21"
+			(uuid "6a5c6a55-b6d4-4a43-a018-82f46f310c2d")
+		)
+		(pin "20"
+			(uuid "752ddae3-2472-46ff-81a2-1b106329b36f")
+		)
+		(pin "19"
+			(uuid "c9ba14a5-b916-4d65-b01e-4ab18c855525")
+		)
+		(pin "34"
+			(uuid "c3f68d29-db5a-4cd1-af4b-38544c0ccd91")
+		)
+		(pin "33"
+			(uuid "66a30ece-c893-4b1b-8954-b84e7616a9aa")
+		)
+		(pin "30"
+			(uuid "c6d75d73-7165-4739-9d13-a7b66de7e985")
+		)
+		(pin "32"
+			(uuid "47eae5a3-ad84-463a-aad4-90feb5fee0a8")
+		)
+		(pin "31"
+			(uuid "c07a1ba7-4ed6-4c92-9ef7-1e99c57fe110")
+		)
+		(pin "24"
+			(uuid "0e307fce-7f84-4105-bf4f-c269173f7704")
+		)
+		(pin "23"
+			(uuid "20978246-0481-4224-a62f-5d70f0361f74")
+		)
+		(pin "28"
+			(uuid "22d436a8-b840-4a67-8420-347f2f22b600")
+		)
+		(pin "29"
+			(uuid "1d4fbf4e-f574-46fa-9b8f-6963e2c8aa66")
+		)
+		(pin "27"
+			(uuid "530dd5f5-6acd-4a28-b3ef-148a943ba559")
+		)
+		(pin "22"
+			(uuid "32ede524-eadb-4538-827c-da8886b307e7")
+		)
+		(pin "26"
+			(uuid "6dbd28f4-a2cf-4ff3-b9c9-4f6825bea36a")
+		)
+		(pin "25"
+			(uuid "e4716738-79bd-4773-9c4c-0a748098e849")
+		)
+		(pin "45"
+			(uuid "8ee5835c-affc-4da5-a506-cc909d9414b1")
+		)
+		(pin "52"
+			(uuid "3bef8185-a236-4b7d-8ba6-5e4d85b3b12d")
+		)
+		(pin "42"
+			(uuid "f0696441-7126-4b87-89ee-2b737794f5ff")
+		)
+		(pin "44"
+			(uuid "46415c08-0889-40b9-a750-94a0777ec4ee")
+		)
+		(pin "49"
+			(uuid "b29d4a7f-fdfa-40fd-b628-9e83be23d6cc")
+		)
+		(pin "48"
+			(uuid "36db7919-cdd7-4e92-a090-d402a1ccab94")
+		)
+		(pin "51"
+			(uuid "75fdd45c-e918-41b5-b597-dc5a6404ad32")
+		)
+		(pin "47"
+			(uuid "4011076e-219b-413e-a238-bb314cd9afa1")
+		)
+		(pin "MP"
+			(uuid "4353582f-ac45-492f-ae29-abdebeeeeea6")
+		)
+		(pin "50"
+			(uuid "19eeee29-8b27-4ad0-b28a-7d1b73e3e056")
+		)
+		(pin "43"
+			(uuid "486c408f-8a44-4e68-a17c-9146638a367d")
+		)
+		(pin "46"
+			(uuid "b902a487-59c3-45b2-b3ea-36cd7f0626bc")
+		)
+		(pin "39"
+			(uuid "ca076a81-31b5-4b78-88e8-21093eea55d5")
+		)
+		(pin "40"
+			(uuid "8492b747-67e0-4239-828b-b0a2ae91a1e1")
+		)
+		(pin "41"
+			(uuid "e522b1ab-e1a6-478a-bfc5-cdf34bb82096")
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/af86d82e-846e-5cb2-a928-a1e191f0d802"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 57.15 223.52 90)
 		(unit 1)
@@ -4848,9 +6341,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "418a9ca7-1c43-5b1e-a8ba-820b6911490b")
-		(property "Manufacturer" "Yageo" (at 57.15 223.52 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0722KL" (at 57.15 223.52 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C144680" (at 57.15 223.52 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R704"
 			(at 57.15 218.44 90)
 			(show_name no)
@@ -4902,6 +6392,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0722KL"
+			(at 57.15 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C144680"
+			(at 57.15 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f646316-1260-494d-b83c-e0a5793e8965")
 		)
@@ -4928,9 +6451,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4be3ab85-b563-58ad-951d-9043500f44bc")
-		(property "Manufacturer" "Murata" (at 327.66 149.86 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 327.66 149.86 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 327.66 149.86 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C701"
 			(at 327.66 144.78 90)
 			(show_name no)
@@ -4982,6 +6502,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 327.66 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 327.66 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 327.66 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "27e0614e-e8e1-425a-9eee-d1d52d9df876")
 		)
@@ -5008,9 +6561,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50f3e9ab-8566-53e4-b8ae-b307b4e1ccf3")
-		(property "Manufacturer" "onsemi" (at 405.13 88.9 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "ESD9M5.0ST5G" (at 405.13 88.9 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C242267" (at 405.13 88.9 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "D703"
 			(at 405.13 83.82 0)
 			(show_name no)
@@ -5062,6 +6612,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 405.13 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "ESD9M5.0ST5G"
+			(at 405.13 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C242267"
+			(at 405.13 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77f7f8b8-48f4-44e2-a55d-2c6ff62cf68f")
 		)
@@ -5088,9 +6671,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5733fe96-cc6f-5c5e-b5b4-0da015ac51d7")
-		(property "Manufacturer" "Yageo" (at 327.66 245.11 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0722KL" (at 327.66 245.11 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C144680" (at 327.66 245.11 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R709"
 			(at 327.66 240.03 90)
 			(show_name no)
@@ -5142,6 +6722,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 327.66 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0722KL"
+			(at 327.66 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C144680"
+			(at 327.66 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6752e56d-e411-4b0f-99bf-314249bd555d")
 		)
@@ -5168,9 +6781,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c542d97-f298-526e-a985-ccd0ac6f9aff")
-		(property "Manufacturer" "Yageo" (at 241.3 105.41 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "RC0603JR-070RL" (at 241.3 105.41 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C95177" (at 241.3 105.41 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R702"
 			(at 241.3 100.33 90)
 			(show_name no)
@@ -5222,6 +6832,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 241.3 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 241.3 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C95177"
+			(at 241.3 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "65aef4ba-800a-4466-b115-8bb33d31fcfe")
 		)
@@ -5248,9 +6891,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d1029f9-f450-5566-9ebe-a92caf9aa32e")
-		(property "Manufacturer" "onsemi" (at 238.76 67.31 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "ESD9M5.0ST5G" (at 238.76 67.31 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C242267" (at 238.76 67.31 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "D702"
 			(at 238.76 62.23 0)
 			(show_name no)
@@ -5299,6 +6939,39 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 238.76 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "ESD9M5.0ST5G"
+			(at 238.76 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C242267"
+			(at 238.76 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -5402,9 +7075,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6620301b-2820-5318-b2bf-6f195ab4c7b7")
-		(property "Manufacturer" "Yageo" (at 190.5 220.98 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0710KL" (at 190.5 220.98 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116677" (at 190.5 220.98 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R706"
 			(at 190.5 215.9 90)
 			(show_name no)
@@ -5456,6 +7126,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 190.5 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0710KL"
+			(at 190.5 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116677"
+			(at 190.5 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a5af5865-a77f-4351-b433-15eb00f53f23")
 		)
@@ -5482,9 +7185,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6899e6ef-5d97-560f-9ea5-76accab9b1ee")
-		(property "Manufacturer" "onsemi" (at 405.13 120.65 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "ESD9M5.0ST5G" (at 405.13 120.65 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C242267" (at 405.13 120.65 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "D705"
 			(at 405.13 115.57 0)
 			(show_name no)
@@ -5536,6 +7236,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 405.13 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "ESD9M5.0ST5G"
+			(at 405.13 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C242267"
+			(at 405.13 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6ce4ddc3-be0d-46aa-abae-e7555e8b680f")
 		)
@@ -5552,6 +7285,217 @@
 		)
 	)
 	(symbol
+		(lib_id "P4-Power-and-Functions-Aux-Board:ModemStandoff")
+		(at 71.12 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6fceb2b3-dfc0-5d77-a118-741f0c55da55")
+		(property "Reference" "H701"
+			(at 71.12 166.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Modem standoff"
+			(at 71.12 168.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "P4-Power-and-Functions-Aux-Board:JAE_SM3ZS067U410-NUT1"
+			(at 71.12 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JAE Electronics"
+			(at 71.12 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "SM3ZS067U410-NUT1-R1200"
+			(at 71.12 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C5137457"
+			(at 71.12 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4bacb7a-b676-5627-af72-0bf02f4e8043")
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/af86d82e-846e-5cb2-a928-a1e191f0d802"
+					(reference "H701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem")
+		(at 131 170 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "70ceb446-dec0-5be2-a618-7c120b55d8bc")
+		(property "Reference" "H702"
+			(at 131 167.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Modem retaining screw"
+			(at 131 170 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 131 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 131 170 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 131 170 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MODDIY"
+			(at 131 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "CM2X3-4.5"
+			(at 131 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 131 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/af86d82e-846e-5cb2-a928-a1e191f0d802"
+					(reference "H702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 241.3 120.65 90)
 		(unit 1)
@@ -5562,9 +7506,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "781ba7ce-b10b-5e64-b6fc-00a292829156")
-		(property "Manufacturer" "Yageo" (at 241.3 120.65 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0722RL" (at 241.3 120.65 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C138283" (at 241.3 120.65 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R703"
 			(at 241.3 115.57 90)
 			(show_name no)
@@ -5616,6 +7557,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 241.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0722RL"
+			(at 241.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C138283"
+			(at 241.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b0a25c97-85df-41e1-be10-cc3b3b002013")
 		)
@@ -5642,9 +7616,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b60e152-dbf3-5771-a1ac-fb42cd146dbe")
-		(property "Manufacturer" "Yageo" (at 392.43 245.11 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-07100KL" (at 392.43 245.11 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116674" (at 392.43 245.11 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R711"
 			(at 392.43 240.03 90)
 			(show_name no)
@@ -5696,6 +7667,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 392.43 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-07100KL"
+			(at 392.43 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116674"
+			(at 392.43 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f31c0f44-9e5f-4ae7-b840-6db68f03873c")
 		)
@@ -5722,8 +7726,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81c3c124-b02f-5d7f-b970-6f7052acdf41")
-		(property "Manufacturer" "JST" (at 166.37 64.77 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C161692" (at 166.37 64.77 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "J701"
 			(at 166.37 54.61 0)
 			(show_name no)
@@ -5772,6 +7774,28 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 166.37 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C161692"
+			(at 166.37 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -5824,9 +7848,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83d6a658-a21b-55e6-8d66-bba9cd0c0663")
-		(property "Manufacturer" "Murata" (at 163.83 100.33 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C105KA64D" (at 163.83 100.33 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C161212" (at 163.83 100.33 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C702"
 			(at 163.83 95.25 90)
 			(show_name no)
@@ -5878,6 +7899,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 163.83 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C105KA64D"
+			(at 163.83 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C161212"
+			(at 163.83 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b945430-76ad-4df0-b084-1e6e0dc4780e")
 		)
@@ -5894,6 +7948,110 @@
 		)
 	)
 	(symbol
+		(lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem")
+		(at 185 170 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "864dc8f2-9e7d-5790-afbb-ab8e08445f5e")
+		(property "Reference" "M701"
+			(at 185 167.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "SIM7600G-H-M2"
+			(at 185 170 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185 170 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185 170 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SIMCom"
+			(at 185 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "SIM7600G-H-M2"
+			(at 185 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 185 170 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/af86d82e-846e-5cb2-a928-a1e191f0d802"
+					(reference "M701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 163.83 118.11 90)
 		(unit 1)
@@ -5904,9 +8062,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89175820-9a3e-54e6-b842-ccc5fbadd7e5")
-		(property "Manufacturer" "Murata" (at 163.83 118.11 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 163.83 118.11 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 163.83 118.11 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C703"
 			(at 163.83 113.03 90)
 			(show_name no)
@@ -5958,6 +8113,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 163.83 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 163.83 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 163.83 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31209582-5ec8-4e43-a46f-aa6a91580412")
 		)
@@ -5984,9 +8172,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94b967e1-c537-5bf6-a6eb-65dccd6b125c")
-		(property "Manufacturer" "onsemi" (at 405.13 105.41 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "ESD9M5.0ST5G" (at 405.13 105.41 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C242267" (at 405.13 105.41 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "D704"
 			(at 405.13 100.33 0)
 			(show_name no)
@@ -6038,6 +8223,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 405.13 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "ESD9M5.0ST5G"
+			(at 405.13 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C242267"
+			(at 405.13 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d78ebcfb-27c0-43d6-97c1-203785fd1a1c")
 		)
@@ -6064,9 +8282,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cc69cd3-6319-5d09-83fa-3a0533dd50db")
-		(property "Manufacturer" "Yageo" (at 57.15 243.84 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-07100KL" (at 57.15 243.84 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116674" (at 57.15 243.84 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R705"
 			(at 57.15 238.76 90)
 			(show_name no)
@@ -6118,6 +8333,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 57.15 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-07100KL"
+			(at 57.15 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116674"
+			(at 57.15 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab75098d-efef-4f9d-b128-88c6fc7d4c17")
 		)
@@ -6144,9 +8392,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1270070-877d-5b01-9370-ed18c8715878")
-		(property "Manufacturer" "Diodes Incorporated" (at 261.62 223.52 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "MMBT3906-7-F" (at 261.62 223.52 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C82762" (at 261.62 223.52 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "Q702"
 			(at 261.62 217.17 0)
 			(show_name no)
@@ -6198,6 +8443,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 261.62 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "MMBT3906-7-F"
+			(at 261.62 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C82762"
+			(at 261.62 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b4931731-8d7c-4a1d-82cb-10017a41c8dd")
 		)
@@ -6227,9 +8505,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a70fb38b-f20a-56aa-8573-dc57c0c709a0")
-		(property "Manufacturer" "onsemi" (at 238.76 50.8 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "ESD9M5.0ST5G" (at 238.76 50.8 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C242267" (at 238.76 50.8 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "D701"
 			(at 238.76 45.72 0)
 			(show_name no)
@@ -6281,6 +8556,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 238.76 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "ESD9M5.0ST5G"
+			(at 238.76 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C242267"
+			(at 238.76 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ade3b62e-72f6-4067-a5fb-7c43d2888341")
 		)
@@ -6307,9 +8615,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9be6bf7-c087-58d5-af95-7631e92f73b4")
-		(property "Manufacturer" "Same Sky (CUI Devices)" (at 330.2 110.49 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "NSIM-2-C" (at 330.2 110.49 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C29799059" (at 330.2 110.49 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "J702"
 			(at 330.2 101.6 0)
 			(show_name no)
@@ -6361,6 +8666,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Same Sky (CUI Devices)"
+			(at 330.2 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "NSIM-2-C"
+			(at 330.2 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C29799059"
+			(at 330.2 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f846a98-b455-4139-99cb-de4cbb461356")
 		)
@@ -6405,9 +8743,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad8b8aec-216a-57fe-9858-f53580b82cb3")
-		(property "Manufacturer" "Yageo" (at 190.5 246.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 190.5 246.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 190.5 246.38 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R707"
 			(at 190.5 241.3 90)
 			(show_name no)
@@ -6459,6 +8794,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 190.5 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 190.5 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 190.5 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1ba61e8f-efbe-4fa2-a2b4-ed894f86ed18")
 		)
@@ -6485,9 +8853,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b26572e1-95df-5dff-9e58-ae0a4a1e3c23")
-		(property "Manufacturer" "Diodes Incorporated" (at 121.92 223.52 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "MMBT3904-7-F" (at 121.92 223.52 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C94514" (at 121.92 223.52 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "Q701"
 			(at 121.92 217.17 0)
 			(show_name no)
@@ -6539,6 +8904,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 121.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "MMBT3904-7-F"
+			(at 121.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C94514"
+			(at 121.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af105e3e-557c-46ab-b01c-ea0761a725e4")
 		)
@@ -6568,9 +8966,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c370d672-8ba4-570a-a0d5-3654418ece46")
-		(property "Manufacturer" "Yageo" (at 327.66 220.98 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-074K7L" (at 327.66 220.98 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116697" (at 327.66 220.98 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R708"
 			(at 327.66 215.9 90)
 			(show_name no)
@@ -6622,6 +9017,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 327.66 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-074K7L"
+			(at 327.66 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116697"
+			(at 327.66 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "83837eb6-2179-44ec-9211-0ca5a67ad7e5")
 		)
@@ -6648,8 +9076,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8cc59c9-b58b-5c2b-b819-9c44a9d5c77a")
-		(property "Manufacturer" "Amphenol" (at 69.85 101.6 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C4594496" (at 69.85 101.6 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "J1"
 			(at 69.85 48.26 0)
 			(show_name no)
@@ -6698,6 +9124,28 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 69.85 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C4594496"
+			(at 69.85 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -6939,9 +9387,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb777410-a8b4-58f8-b89c-b312c44cf4a7")
-		(property "Manufacturer" "Yageo" (at 241.3 88.9 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0722RL" (at 241.3 88.9 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C138283" (at 241.3 88.9 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R701"
 			(at 241.3 83.82 90)
 			(show_name no)
@@ -6993,6 +9438,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0722RL"
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C138283"
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a249c7b-e3da-4ac4-a8c9-4a6c3425e12d")
 		)
@@ -7019,9 +9497,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdc81e33-b925-5f25-b0e7-3bee4635313d")
-		(property "Manufacturer" "Yageo" (at 392.43 220.98 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-07100KL" (at 392.43 220.98 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116674" (at 392.43 220.98 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R710"
 			(at 392.43 215.9 90)
 			(show_name no)
@@ -7073,6 +9548,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 392.43 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-07100KL"
+			(at 392.43 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116674"
+			(at 392.43 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c493fa2-872f-4af9-abb8-b347073a008e")
 		)
@@ -7088,34 +9596,4 @@
 			)
 		)
 	)
-
-	(symbol (lib_id "P4-Power-and-Functions-Aux-Board:ModemStandoff") (at 71.12 172.72 0) (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "6fceb2b3-dfc0-5d77-a118-741f0c55da55")
-		(property "Reference" "H701" (at 71.12 166.72 0) (effects (font (size 1 1))))
-		(property "Value" "Modem standoff" (at 71.12 168.92 0) (effects (font (size 1 1))))
-		(property "Footprint" "P4-Power-and-Functions-Aux-Board:JAE_SM3ZS067U410-NUT1" (at 71.12 172.72 0) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "JAE Electronics" (at 71.12 172.72 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "SM3ZS067U410-NUT1-R1200" (at 71.12 172.72 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C5137457" (at 71.12 172.72 0) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "b4bacb7a-b676-5627-af72-0bf02f4e8043"))
-		(instances (project "P4-Power-and-Functions-Aux-Board" (path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/af86d82e-846e-5cb2-a928-a1e191f0d802" (reference "H701") (unit 1)))))
-
-	(symbol (lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem") (at 131 170 0) (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no) (uuid "70ceb446-dec0-5be2-a618-7c120b55d8bc")
-		(property "Reference" "H702" (at 131 167.46 0) (effects (font (size 1 1))))
-		(property "Value" "Modem retaining screw" (at 131 170 0) (effects (font (size 1 1))))
-		(property "Footprint" "" (at 131 170 0) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "MODDIY" (at 131 170 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "CM2X3-4.5" (at 131 170 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "" (at 131 170 0) (hide yes) (effects (font (size 1 1))))
-		(instances (project "P4-Power-and-Functions-Aux-Board" (path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/af86d82e-846e-5cb2-a928-a1e191f0d802" (reference "H702") (unit 1)))))
-
-	(symbol (lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem") (at 185 170 0) (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp yes) (uuid "864dc8f2-9e7d-5790-afbb-ab8e08445f5e")
-		(property "Reference" "M701" (at 185 167.46 0) (effects (font (size 1 1))))
-		(property "Value" "SIM7600G-H-M2" (at 185 170 0) (effects (font (size 1 1))))
-		(property "Footprint" "" (at 185 170 0) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "SIMCom" (at 185 170 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "SIM7600G-H-M2" (at 185 170 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "" (at 185 170 0) (hide yes) (effects (font (size 1 1))))
-		(instances (project "P4-Power-and-Functions-Aux-Board" (path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/af86d82e-846e-5cb2-a928-a1e191f0d802" (reference "M701") (unit 1)))))
-
-	(global_label "GND" (shape bidirectional) (at 71.12 175.26 180) (effects (font (size 0.9 0.9)) (justify right)) (uuid "bc11381c-8ad1-5e6b-a1ec-883a29d42a47"))
 )

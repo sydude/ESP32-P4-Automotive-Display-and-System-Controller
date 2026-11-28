@@ -9,167 +9,6 @@
 		(rev "Raptor REV1")
 	)
 	(lib_symbols
-		(symbol "P4-Power-and-Functions-Aux-Board:AssemblyItem" (pin_names (hide yes)) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no)
- (property "Reference" "M" (at 0 2.54 0) (effects (font (size 1 1)))) (property "Value" "AssemblyItem" (at 0 0 0) (effects (font (size 1 1))))
- (symbol "AssemblyItem_0_1" (rectangle (start -18 4.2) (end 18 -2) (stroke (width 0.23) (type default)) (fill (type background)))))
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -1129,6 +968,184 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "P4-Power-and-Functions-Aux-Board:74LVC125A"
 			(pin_names
 				(offset 0.7)
@@ -1455,6 +1472,83 @@
 								(size 1 1)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "P4-Power-and-Functions-Aux-Board:AssemblyItem"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "AssemblyItem"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AssemblyItem_0_1"
+				(rectangle
+					(start -18 4.2)
+					(end 18 -2)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type background)
 					)
 				)
 			)
@@ -3309,7 +3403,7 @@
 	)
 	(text "Half-duplex RS-485  |  A = noninverting, B = inverting at U2. Default to receive."
 		(exclude_from_sim no)
-		(at 21 153 0)
+		(at 23.54 104.74 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -3330,7 +3424,7 @@
 		(uuid "faf3365e-d6d4-593d-8a4b-56533d03af96")
 	)
 	(no_connect
-		(at 194.31 193.04)
+		(at 196.85 144.78)
 		(uuid "b0cd1976-cfa4-5531-a329-35f5f2b711e9")
 	)
 	(global_label "RS_RX"
@@ -3404,7 +3498,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 74.93 177.8 0)
+		(at 77.47 129.54 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3414,7 +3508,7 @@
 		)
 		(uuid "0504452b-5451-5191-b1a0-41aff00e8f59")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.5757 177.8 0)
+			(at 83.1157 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3427,7 +3521,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 143.51 118.11 0)
+		(at 143.51 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3437,7 +3531,7 @@
 		)
 		(uuid "05ae3ede-27c2-5d71-8e1e-63f2fcd3ce78")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 149.1557 118.11 0)
+			(at 149.1557 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3473,7 +3567,7 @@
 	)
 	(global_label "CAN1_H"
 		(shape bidirectional)
-		(at 77.47 53.34 0)
+		(at 77.47 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3483,7 +3577,7 @@
 		)
 		(uuid "08250029-0640-58e6-88e3-4dcd2c03cd11")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.4728 53.34 0)
+			(at 85.4728 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3496,7 +3590,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 52.07 53.34 180)
+		(at 52.07 31.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3506,7 +3600,7 @@
 		)
 		(uuid "0875ba55-01ca-5bd2-8f4f-a3117b298c51")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 46.4243 53.34 0)
+			(at 46.4243 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3519,7 +3613,7 @@
 	)
 	(global_label "CAN2_H"
 		(shape bidirectional)
-		(at 77.47 118.11 0)
+		(at 77.47 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3529,7 +3623,7 @@
 		)
 		(uuid "0a923dca-d714-5ce0-a7b3-5701e8daaf1b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.4728 118.11 0)
+			(at 85.4728 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3542,7 +3636,7 @@
 	)
 	(global_label "RS_DE"
 		(shape bidirectional)
-		(at 46.99 177.8 180)
+		(at 49.53 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3552,7 +3646,7 @@
 		)
 		(uuid "0ba0ca08-d137-54b6-9d7d-3638341d81e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 39.9301 177.8 0)
+			(at 42.4701 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3588,7 +3682,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 269.24 128.27 0)
+		(at 269.24 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3598,7 +3692,7 @@
 		)
 		(uuid "0f8c3764-20e7-5ae3-a7a0-b5c74ab22720")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.8857 128.27 0)
+			(at 274.8857 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3634,7 +3728,7 @@
 	)
 	(global_label "CAN1_L"
 		(shape bidirectional)
-		(at 77.47 55.88 0)
+		(at 77.47 34.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3644,7 +3738,7 @@
 		)
 		(uuid "1484b53c-a370-53ca-986b-c18f1cb46eac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.2585 55.88 0)
+			(at 85.2585 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3657,7 +3751,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 196.85 57.15 180)
+		(at 196.85 35.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3667,7 +3761,7 @@
 		)
 		(uuid "1cad8d91-2291-5627-a9ee-7ef5dce7c4ee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.2043 57.15 0)
+			(at 191.2043 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3703,7 +3797,7 @@
 	)
 	(global_label "CAN1_TERM"
 		(shape bidirectional)
-		(at 392.43 54.61 180)
+		(at 392.43 33.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3713,7 +3807,7 @@
 		)
 		(uuid "1e3d2894-8cdd-5388-9613-94ec99d8eb21")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 381.9415 54.61 0)
+			(at 381.9415 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3726,7 +3820,7 @@
 	)
 	(global_label "CAN1_TX"
 		(shape bidirectional)
-		(at 52.07 50.8 180)
+		(at 52.07 29.21 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3736,7 +3830,7 @@
 		)
 		(uuid "219c4b1a-6bf8-5e67-882f-f9293ff0eb4e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.4673 50.8 0)
+			(at 43.4673 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3795,7 +3889,7 @@
 	)
 	(global_label "RS_TX"
 		(shape bidirectional)
-		(at 46.99 182.88 180)
+		(at 49.53 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3805,7 +3899,7 @@
 		)
 		(uuid "2616cc43-6128-5021-9ff6-0324ac21b87c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.1016 182.88 0)
+			(at 42.6416 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3818,7 +3912,7 @@
 	)
 	(global_label "CAN2_H"
 		(shape bidirectional)
-		(at 325.12 114.3 180)
+		(at 325.12 59.69 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3828,7 +3922,7 @@
 		)
 		(uuid "262f86f3-62fd-5916-91e7-6c9724063076")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 317.1172 114.3 0)
+			(at 317.1172 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3841,7 +3935,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 194.31 198.12 180)
+		(at 196.85 149.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3851,7 +3945,7 @@
 		)
 		(uuid "2d60f2d9-0b22-55ee-97b4-0b3275b5fd45")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.6643 198.12 0)
+			(at 191.2043 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3956,7 +4050,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 269.24 110.49 0)
+		(at 269.24 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3966,7 +4060,7 @@
 		)
 		(uuid "361cbdc1-e4c0-58ed-921c-532c71cd8451")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.8857 110.49 0)
+			(at 274.8857 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4025,7 +4119,7 @@
 	)
 	(global_label "CAN1_RX"
 		(shape bidirectional)
-		(at 52.07 58.42 180)
+		(at 52.07 36.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4035,7 +4129,7 @@
 		)
 		(uuid "3bb1b634-ad6b-5701-b801-30a73e6704b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.253 58.42 0)
+			(at 43.253 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4140,7 +4234,7 @@
 	)
 	(global_label "AUX_3V3"
 		(shape bidirectional)
-		(at 77.47 58.42 0)
+		(at 77.47 36.83 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4150,7 +4244,7 @@
 		)
 		(uuid "45686fd7-8b07-548c-a700-5abcdb16b856")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.1155 58.42 0)
+			(at 86.1155 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4186,7 +4280,7 @@
 	)
 	(global_label "CAN2_L"
 		(shape bidirectional)
-		(at 196.85 119.38 180)
+		(at 196.85 64.77 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4196,7 +4290,7 @@
 		)
 		(uuid "46d966c2-8a0f-5fb8-b96e-8a56375fb658")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.0615 119.38 0)
+			(at 189.0615 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4232,7 +4326,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 269.24 63.5 0)
+		(at 269.24 41.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4242,7 +4336,7 @@
 		)
 		(uuid "4c8f451c-e7b3-5241-b27a-4c3398f628c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.8857 63.5 0)
+			(at 274.8857 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4255,7 +4349,7 @@
 	)
 	(global_label "RS_TERM"
 		(shape bidirectional)
-		(at 334.01 180.34 0)
+		(at 336.55 132.08 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4265,7 +4359,7 @@
 		)
 		(uuid "4d8dd482-b500-53e6-9196-35088f085264")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 342.7842 180.34 0)
+			(at 345.3242 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4301,7 +4395,7 @@
 	)
 	(global_label "CAN2_TERM"
 		(shape bidirectional)
-		(at 392.43 119.38 180)
+		(at 392.43 64.77 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4311,7 +4405,7 @@
 		)
 		(uuid "4e347ab8-10a8-5c3d-a0aa-27565fe17633")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 381.9415 119.38 0)
+			(at 381.9415 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4324,7 +4418,7 @@
 	)
 	(global_label "AUX_3V3"
 		(shape bidirectional)
-		(at 261.62 195.58 180)
+		(at 264.16 147.32 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4334,7 +4428,7 @@
 		)
 		(uuid "4f911837-86b6-5ad7-9339-23001b3351cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.9745 195.58 0)
+			(at 255.5145 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4370,7 +4464,7 @@
 	)
 	(global_label "RS_A"
 		(shape bidirectional)
-		(at 46.99 187.96 180)
+		(at 49.53 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4380,7 +4474,7 @@
 		)
 		(uuid "52b3a799-19cb-562b-96eb-7c4ee1e4a8a1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.873 187.96 0)
+			(at 43.413 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4462,7 +4556,7 @@
 	)
 	(global_label "RS_RX"
 		(shape bidirectional)
-		(at 74.93 182.88 0)
+		(at 77.47 134.62 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4472,7 +4566,7 @@
 		)
 		(uuid "567de918-de6b-5fd1-a6f3-baf6b09e4946")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.0327 182.88 0)
+			(at 84.5727 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4531,7 +4625,7 @@
 	)
 	(global_label "SYS_5V"
 		(shape bidirectional)
-		(at 52.07 55.88 180)
+		(at 52.07 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4541,7 +4635,7 @@
 		)
 		(uuid "61bce870-4bb9-5176-a4b5-665d5be3b54d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.3674 55.88 0)
+			(at 44.3674 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4577,7 +4671,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 194.31 185.42 180)
+		(at 196.85 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4587,7 +4681,7 @@
 		)
 		(uuid "63def09c-b8a8-5ac5-91d8-357170303ea1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.6643 185.42 0)
+			(at 191.2043 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4623,7 +4717,7 @@
 	)
 	(global_label "RS_B"
 		(shape bidirectional)
-		(at 121.92 193.04 180)
+		(at 124.46 144.78 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4633,7 +4727,7 @@
 		)
 		(uuid "7387cbb0-e570-558e-85bf-4135265df945")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.6744 193.04 0)
+			(at 118.2144 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4646,7 +4740,7 @@
 	)
 	(global_label "RS_A"
 		(shape bidirectional)
-		(at 121.92 187.96 180)
+		(at 124.46 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4656,7 +4750,7 @@
 		)
 		(uuid "74bc1d29-ddac-5974-8533-0391c2f4f9e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.803 187.96 0)
+			(at 118.343 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4669,7 +4763,7 @@
 	)
 	(global_label "AUX_3V3"
 		(shape bidirectional)
-		(at 261.62 63.5 180)
+		(at 261.62 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4679,7 +4773,7 @@
 		)
 		(uuid "7681fa3b-67b9-568f-8220-5453846d5b04")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.9745 63.5 0)
+			(at 252.9745 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4692,7 +4786,7 @@
 	)
 	(global_label "CAN1_L"
 		(shape bidirectional)
-		(at 118.11 55.88 180)
+		(at 118.11 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4702,7 +4796,7 @@
 		)
 		(uuid "770d819c-feda-5a1f-a6a0-2e3c03fcd788")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.3215 55.88 0)
+			(at 110.3215 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4715,7 +4809,7 @@
 	)
 	(global_label "CAN2_H"
 		(shape bidirectional)
-		(at 118.11 118.11 180)
+		(at 118.11 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4725,7 +4819,7 @@
 		)
 		(uuid "79e48a17-7afa-55d3-bc9a-9e384e1e4ac6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.1072 118.11 0)
+			(at 110.1072 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4738,7 +4832,7 @@
 	)
 	(global_label "RS_A"
 		(shape bidirectional)
-		(at 194.31 187.96 180)
+		(at 196.85 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4748,7 +4842,7 @@
 		)
 		(uuid "7bb762ee-9715-57a8-8c7c-feccc589758c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.193 187.96 0)
+			(at 190.733 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4761,7 +4855,7 @@
 	)
 	(global_label "CAN2_L"
 		(shape bidirectional)
-		(at 118.11 120.65 180)
+		(at 118.11 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4771,7 +4865,7 @@
 		)
 		(uuid "7c43b314-d32f-5812-a43e-e6950365f2c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.3215 120.65 0)
+			(at 110.3215 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4830,7 +4924,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 196.85 121.92 180)
+		(at 196.85 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4840,7 +4934,7 @@
 		)
 		(uuid "7f65ade5-1772-5d0f-834c-021eea60a745")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.2043 121.92 0)
+			(at 191.2043 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4876,7 +4970,7 @@
 	)
 	(global_label "CAN2_RX"
 		(shape bidirectional)
-		(at 52.07 123.19 180)
+		(at 52.07 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4886,7 +4980,7 @@
 		)
 		(uuid "8803f09b-e100-57d9-9f3d-833cb0721a4d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.253 123.19 0)
+			(at 43.253 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4922,7 +5016,7 @@
 	)
 	(global_label "CAN1_TERM"
 		(shape bidirectional)
-		(at 332.74 49.53 0)
+		(at 332.74 27.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4932,7 +5026,7 @@
 		)
 		(uuid "8aa29f7b-3ccb-5554-94c8-c67a69890232")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 343.2285 49.53 0)
+			(at 343.2285 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4968,7 +5062,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 269.24 176.53 0)
+		(at 271.78 128.27 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4978,7 +5072,7 @@
 		)
 		(uuid "92aad724-6c20-5aa9-9295-3cf154024989")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.8857 176.53 0)
+			(at 277.4257 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5037,7 +5131,7 @@
 	)
 	(global_label "CAN1_H"
 		(shape bidirectional)
-		(at 196.85 52.07 180)
+		(at 196.85 30.48 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5047,7 +5141,7 @@
 		)
 		(uuid "9c91c310-9d48-5c54-a7c1-5ef13b58e2de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.8472 52.07 0)
+			(at 188.8472 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5060,17 +5154,17 @@
 	)
 	(global_label "CAN2_L"
 		(shape bidirectional)
-		(at 392.43 121.92 180)
+		(at 402.59 64.77 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "9e385f4d-679e-5831-ba9e-ee039b3b6934")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 384.6415 121.92 0)
+			(at 394.8015 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5083,7 +5177,7 @@
 	)
 	(global_label "SYS_5V"
 		(shape bidirectional)
-		(at 52.07 120.65 180)
+		(at 52.07 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5093,7 +5187,7 @@
 		)
 		(uuid "9eadfef8-5552-53d1-8dff-7a0ed16af415")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.3674 120.65 0)
+			(at 44.3674 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5106,7 +5200,7 @@
 	)
 	(global_label "RS_B"
 		(shape bidirectional)
-		(at 46.99 190.5 180)
+		(at 49.53 142.24 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5116,7 +5210,7 @@
 		)
 		(uuid "a14a26fc-27a6-58aa-b6e6-d2ccaf01791a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.7444 190.5 0)
+			(at 43.2844 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5152,7 +5246,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 52.07 118.11 180)
+		(at 52.07 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5162,7 +5256,7 @@
 		)
 		(uuid "a38eeab2-6e3c-5746-bc6c-27358b861860")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 46.4243 118.11 0)
+			(at 46.4243 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5175,7 +5269,7 @@
 	)
 	(global_label "AUX_3V3"
 		(shape bidirectional)
-		(at 74.93 175.26 0)
+		(at 77.47 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5185,7 +5279,7 @@
 		)
 		(uuid "a47e03c5-e1f9-5be1-8c4f-d76a1b02e5e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.5755 175.26 0)
+			(at 86.1155 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5221,7 +5315,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 77.47 115.57 0)
+		(at 77.47 60.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5231,7 +5325,7 @@
 		)
 		(uuid "a8baad03-0f87-5491-8565-0c2ea37cf96b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.1157 115.57 0)
+			(at 83.1157 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5267,7 +5361,7 @@
 	)
 	(global_label "CAN2_TX"
 		(shape bidirectional)
-		(at 52.07 115.57 180)
+		(at 52.07 60.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5277,7 +5371,7 @@
 		)
 		(uuid "a9fd210e-b1ae-5530-be57-3e9151b28edc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.4673 115.57 0)
+			(at 43.4673 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5359,7 +5453,7 @@
 	)
 	(global_label "CAN2_TERM"
 		(shape bidirectional)
-		(at 332.74 114.3 0)
+		(at 332.74 59.69 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5369,7 +5463,7 @@
 		)
 		(uuid "b24444f5-e7b1-595b-8deb-5731623f6112")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 343.2285 114.3 0)
+			(at 343.2285 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5451,7 +5545,7 @@
 	)
 	(global_label "CAN2_L"
 		(shape bidirectional)
-		(at 77.47 120.65 0)
+		(at 77.47 66.04 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5461,7 +5555,7 @@
 		)
 		(uuid "b9118cd0-fb0f-593a-9ccb-e241f661b053")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.2585 120.65 0)
+			(at 85.2585 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5497,17 +5591,17 @@
 	)
 	(global_label "CAN1_L"
 		(shape bidirectional)
-		(at 392.43 57.15 180)
+		(at 402.59 33.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "be3473f5-292a-528a-af90-7d9d4aab99d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 384.6415 57.15 0)
+			(at 394.8015 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5520,7 +5614,7 @@
 	)
 	(global_label "AUX_3V3"
 		(shape bidirectional)
-		(at 261.62 128.27 180)
+		(at 261.62 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5530,7 +5624,7 @@
 		)
 		(uuid "bf3715d6-f502-577a-b84d-2366d2953330")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.9745 128.27 0)
+			(at 252.9745 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5566,7 +5660,7 @@
 	)
 	(global_label "AUX_3V3"
 		(shape bidirectional)
-		(at 261.62 176.53 180)
+		(at 264.16 128.27 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5576,7 +5670,7 @@
 		)
 		(uuid "c739d0cf-57d1-55ed-9ee5-4a3222fb5e86")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.9745 176.53 0)
+			(at 255.5145 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5612,7 +5706,7 @@
 	)
 	(global_label "RS_A"
 		(shape bidirectional)
-		(at 326.39 180.34 180)
+		(at 328.93 132.08 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5622,7 +5716,7 @@
 		)
 		(uuid "d1df971d-3170-5b89-945b-2473f9f4a69d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 320.273 180.34 0)
+			(at 322.813 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5658,7 +5752,7 @@
 	)
 	(global_label "CAN1_L"
 		(shape bidirectional)
-		(at 196.85 54.61 180)
+		(at 196.85 33.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5668,7 +5762,7 @@
 		)
 		(uuid "d3c85372-c19e-5cdd-99f8-133d7100ba84")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.0615 54.61 0)
+			(at 189.0615 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5681,17 +5775,17 @@
 	)
 	(global_label "RS_B"
 		(shape bidirectional)
-		(at 392.43 187.96 180)
+		(at 405.13 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d4596c91-c7e2-5603-a1e2-3cbcdcb7d177")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 386.1844 187.96 0)
+			(at 398.8844 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5704,7 +5798,7 @@
 	)
 	(global_label "RS_TERM"
 		(shape bidirectional)
-		(at 392.43 185.42 180)
+		(at 394.97 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5714,7 +5808,7 @@
 		)
 		(uuid "d4e5461d-b89a-527a-9017-8dad1f8ad93e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 383.6558 185.42 0)
+			(at 386.1958 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5750,7 +5844,7 @@
 	)
 	(global_label "CAN1_H"
 		(shape bidirectional)
-		(at 325.12 49.53 180)
+		(at 325.12 27.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5760,7 +5854,7 @@
 		)
 		(uuid "d7334b62-5d58-5648-982d-7841925c5b22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 317.1172 49.53 0)
+			(at 317.1172 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5773,7 +5867,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 147.32 190.5 0)
+		(at 149.86 142.24 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5783,7 +5877,7 @@
 		)
 		(uuid "d8d0d2ee-e0a8-5b3c-a6ac-469fcd435c7d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.9657 190.5 0)
+			(at 155.5057 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5819,7 +5913,7 @@
 	)
 	(global_label "SYS_5V"
 		(shape bidirectional)
-		(at 261.62 110.49 180)
+		(at 261.62 55.88 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5829,7 +5923,7 @@
 		)
 		(uuid "de976826-456a-5347-b8fe-80f7beba16c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 253.9174 110.49 0)
+			(at 253.9174 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5842,7 +5936,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 77.47 50.8 0)
+		(at 77.47 29.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5852,7 +5946,7 @@
 		)
 		(uuid "e05752d1-a89a-52b9-95f3-855d789550a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.1157 50.8 0)
+			(at 83.1157 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5865,7 +5959,7 @@
 	)
 	(global_label "P4_3V3_REF"
 		(shape bidirectional)
-		(at 474.98 39.37 270)
+		(at 474.98 17.78 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5875,7 +5969,7 @@
 		)
 		(uuid "e0aa8631-8667-554c-8f54-f4abc2132782")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 474.98 50.3726 90)
+			(at 474.98 28.7826 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5888,7 +5982,7 @@
 	)
 	(global_label "CAN1_H"
 		(shape bidirectional)
-		(at 118.11 53.34 180)
+		(at 118.11 31.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5898,7 +5992,7 @@
 		)
 		(uuid "e0d0b7f0-59fb-51a2-b000-4f2d534c0ea1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.1072 53.34 0)
+			(at 110.1072 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5911,7 +6005,7 @@
 	)
 	(global_label "AUX_3V3"
 		(shape bidirectional)
-		(at 77.47 123.19 0)
+		(at 77.47 68.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5921,7 +6015,7 @@
 		)
 		(uuid "e2a18db5-f5b2-5387-843c-fe2ca7d7442e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.1155 123.19 0)
+			(at 86.1155 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5934,7 +6028,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 194.31 198.12 180)
+		(at 196.85 149.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5944,7 +6038,7 @@
 		)
 		(uuid "e48eb97e-4dde-5758-ab72-a48c4b96af87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.6643 198.12 0)
+			(at 191.2043 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6026,7 +6120,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 269.24 45.72 0)
+		(at 269.24 24.13 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6036,7 +6130,7 @@
 		)
 		(uuid "e86546f0-48ae-580a-b206-e1589bf3c549")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.8857 45.72 0)
+			(at 274.8857 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6164,7 +6258,7 @@
 	)
 	(global_label "SYS_5V"
 		(shape bidirectional)
-		(at 261.62 45.72 180)
+		(at 261.62 24.13 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6174,7 +6268,7 @@
 		)
 		(uuid "edb46820-9e1d-5fd6-9f97-54c46566d6f0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 253.9174 45.72 0)
+			(at 253.9174 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6279,7 +6373,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 143.51 53.34 0)
+		(at 143.51 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6289,7 +6383,7 @@
 		)
 		(uuid "f3753e2c-253e-5bd7-a968-cb8d4021b2fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 149.1557 53.34 0)
+			(at 149.1557 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6371,7 +6465,7 @@
 	)
 	(global_label "RS_B"
 		(shape bidirectional)
-		(at 194.31 190.5 180)
+		(at 196.85 142.24 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6381,7 +6475,7 @@
 		)
 		(uuid "f6b1ce46-5b10-57f8-a179-cbef53b32361")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.0644 190.5 0)
+			(at 190.6044 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6394,7 +6488,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 269.24 195.58 0)
+		(at 271.78 147.32 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6404,7 +6498,7 @@
 		)
 		(uuid "f88f4504-8f6f-5d4e-9e77-84abce7ff52d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.8857 195.58 0)
+			(at 277.4257 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6463,7 +6557,7 @@
 	)
 	(global_label "CAN2_H"
 		(shape bidirectional)
-		(at 196.85 116.84 180)
+		(at 196.85 62.23 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6473,7 +6567,7 @@
 		)
 		(uuid "fa7a6369-97a4-5a0d-bfe8-e9da5582d9e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.8472 116.84 0)
+			(at 188.8472 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6486,7 +6580,7 @@
 	)
 	(global_label "RS_DE"
 		(shape bidirectional)
-		(at 46.99 175.26 180)
+		(at 49.53 127 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6496,7 +6590,7 @@
 		)
 		(uuid "feff0fb8-31e5-5396-aa6d-2c7179cff995")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 39.9301 175.26 0)
+			(at 42.4701 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6518,9 +6612,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "009a42b7-fd34-5aea-a876-309ca1575fa3")
-		(property "Manufacturer" "Nexperia" (at 66.04 267.97 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "74LVC125APW,118" (at 66.04 267.97 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C6059" (at 66.04 267.97 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U410"
 			(at 66.04 255.27 0)
 			(show_name no)
@@ -6569,6 +6660,39 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 66.04 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "74LVC125APW,118"
+			(at 66.04 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C6059"
+			(at 66.04 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -6625,7 +6749,7 @@
 	)
 	(symbol
 		(lib_id "P4-Power-and-Functions-Aux-Board:PESD2CANFD24V-T")
-		(at 130.81 54.61 0)
+		(at 130.81 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6634,11 +6758,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15a99a42-8928-5494-b2a6-31db546c21a8")
-		(property "Manufacturer" "Nexperia" (at 130.81 54.61 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "PESD2CANFD24V-TR" (at 130.81 54.61 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C552486" (at 130.81 54.61 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U6"
-			(at 130.81 48.26 0)
+			(at 130.81 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6648,7 +6769,7 @@
 			)
 		)
 		(property "Value" "PESD2CANFD24V-T"
-			(at 130.81 50.8 0)
+			(at 130.81 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6658,7 +6779,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 130.81 53.34 0)
+			(at 130.81 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6669,7 +6790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 54.61 0)
+			(at 130.81 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6679,12 +6800,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 54.61 0)
+			(at 130.81 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 130.81 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "PESD2CANFD24V-TR"
+			(at 130.81 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C552486"
+			(at 130.81 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -6708,7 +6862,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 265.43 110.49 90)
+		(at 265.43 55.88 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6717,11 +6871,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "258fa532-1ed5-54b6-8dd6-56d17f7ccf31")
-		(property "Manufacturer" "Murata" (at 265.43 110.49 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 265.43 110.49 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 265.43 110.49 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C412"
-			(at 265.43 105.41 90)
+			(at 265.43 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6731,7 +6882,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 265.43 107.95 90)
+			(at 265.43 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6741,7 +6892,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 265.43 110.49 90)
+			(at 265.43 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6752,7 +6903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 110.49 0)
+			(at 265.43 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6762,12 +6913,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 110.49 0)
+			(at 265.43 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 265.43 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 265.43 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 265.43 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -6797,9 +6981,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "293e468f-dba9-5a57-ae41-1498c0e1d135")
-		(property "Manufacturer" "Yageo" (at 302.26 248.92 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 302.26 248.92 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 302.26 248.92 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R424"
 			(at 302.26 243.84 90)
 			(show_name no)
@@ -6851,6 +7032,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 302.26 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 302.26 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 302.26 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b609a784-f674-4b6c-ab53-0ec827bcaa48")
 		)
@@ -6877,9 +7091,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2adf07d7-36f6-54c2-9ccd-1630035178a1")
-		(property "Manufacturer" "Yageo" (at 302.26 265.43 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 302.26 265.43 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 302.26 265.43 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R425"
 			(at 302.26 260.35 90)
 			(show_name no)
@@ -6931,6 +7142,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 302.26 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 302.26 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 302.26 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7ac796fd-3d17-4189-bb3e-aac2e3e58e5c")
 		)
@@ -6957,9 +7201,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "311bb7c7-8fee-5958-9222-e47dc89108cc")
-		(property "Manufacturer" "Yageo" (at 240.03 248.92 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 240.03 248.92 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 240.03 248.92 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R420"
 			(at 240.03 243.84 90)
 			(show_name no)
@@ -7011,6 +7252,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 240.03 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 240.03 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 240.03 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "67548e2d-90ac-4875-a06d-1f63a0f3c172")
 		)
@@ -7027,21 +7301,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 330.2 180.34 90)
+		(lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem")
+		(at 75 300 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "403c625e-d841-557f-a336-618387337b3c")
-		(property "Manufacturer" "Yageo" (at 330.2 180.34 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC1206FR-07120RL" (at 330.2 180.34 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C229293" (at 330.2 180.34 0) (hide yes) (effects (font (size 1 1))))
-		(property "Reference" "R12"
-			(at 330.2 175.26 90)
+		(uuid "39bdc644-eb43-5b0d-aee4-71763eb02929")
+		(property "Reference" "JP414"
+			(at 75 297.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7050,8 +7321,8 @@
 				)
 			)
 		)
-		(property "Value" "120R 1%"
-			(at 330.2 177.8 90)
+		(property "Value" "JP411 shunt"
+			(at 75 300 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7060,8 +7331,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 330.2 180.34 90)
+		(property "Footprint" ""
+			(at 75 300 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7072,7 +7343,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 330.2 180.34 0)
+			(at 75 300 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7082,12 +7353,357 @@
 			)
 		)
 		(property "Description" ""
-			(at 330.2 180.34 0)
+			(at 75 300 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 75 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "X2541-A1NIB"
+			(at 75 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C2938578"
+			(at 75 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/cbc4d441-1c7a-5870-85a8-d36c35374eec"
+					(reference "JP414")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem")
+		(at 125 300 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3abdc7d7-ec43-5ca2-afe4-730d4bb03dee")
+		(property "Reference" "JP415"
+			(at 125 297.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "JP412 shunt"
+			(at 125 300 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125 300 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125 300 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 125 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "X2541-A1NIB"
+			(at 125 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C2938578"
+			(at 125 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/cbc4d441-1c7a-5870-85a8-d36c35374eec"
+					(reference "JP415")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem")
+		(at 175 300 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3bbdc96a-ed43-5e37-a8e4-67ec4cb03f87")
+		(property "Reference" "JP416"
+			(at 175 297.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "JP413 shunt"
+			(at 175 300 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175 300 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175 300 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 175 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "X2541-A1NIB"
+			(at 175 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C2938578"
+			(at 175 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/cbc4d441-1c7a-5870-85a8-d36c35374eec"
+					(reference "JP416")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 332.74 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "403c625e-d841-557f-a336-618387337b3c")
+		(property "Reference" "R12"
+			(at 332.74 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "120R 1%"
+			(at 332.74 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 332.74 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 332.74 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC1206FR-07120RL"
+			(at 332.74 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C229293"
+			(at 332.74 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -7108,7 +7724,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 265.43 176.53 90)
+		(at 267.97 128.27 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7117,11 +7733,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fa3a21f-cd39-5859-93d9-2a81f33e991f")
-		(property "Manufacturer" "Murata" (at 265.43 176.53 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 265.43 176.53 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 265.43 176.53 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C4"
-			(at 265.43 171.45 90)
+			(at 267.97 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7131,7 +7744,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 265.43 173.99 90)
+			(at 267.97 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7141,7 +7754,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 265.43 176.53 90)
+			(at 267.97 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7152,7 +7765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 176.53 0)
+			(at 267.97 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7162,12 +7775,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 176.53 0)
+			(at 267.97 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 267.97 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 267.97 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 267.97 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -7188,7 +7834,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 328.93 114.3 90)
+		(at 328.93 59.69 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7197,11 +7843,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "548e77f1-c588-58ab-bf95-d3175801b54a")
-		(property "Manufacturer" "Yageo" (at 328.93 114.3 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC1206FR-07120RL" (at 328.93 114.3 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C229293" (at 328.93 114.3 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R412"
-			(at 328.93 109.22 90)
+			(at 328.93 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7211,7 +7854,7 @@
 			)
 		)
 		(property "Value" "120R 1%"
-			(at 328.93 111.76 90)
+			(at 328.93 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7221,7 +7864,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 328.93 114.3 90)
+			(at 328.93 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7232,7 +7875,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 328.93 114.3 0)
+			(at 328.93 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7242,12 +7885,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 328.93 114.3 0)
+			(at 328.93 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 328.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC1206FR-07120RL"
+			(at 328.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C229293"
+			(at 328.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -7277,9 +7953,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "553b6338-5757-5fde-b489-419e9e4d0117")
-		(property "Manufacturer" "Yageo" (at 374.65 264.16 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-07100KL" (at 374.65 264.16 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116674" (at 374.65 264.16 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R433"
 			(at 374.65 259.08 90)
 			(show_name no)
@@ -7331,6 +8004,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 374.65 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-07100KL"
+			(at 374.65 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116674"
+			(at 374.65 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1473ba16-3219-4f4e-a5f4-bc986be93f18")
 		)
@@ -7348,7 +8054,7 @@
 	)
 	(symbol
 		(lib_id "P4-Power-and-Functions-Aux-Board:PESD2CANFD24V-T")
-		(at 130.81 119.38 0)
+		(at 130.81 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7357,11 +8063,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c60a7f9-3857-5715-a0e2-43e59ae55b34")
-		(property "Manufacturer" "Nexperia" (at 130.81 119.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "PESD2CANFD24V-TR" (at 130.81 119.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C552486" (at 130.81 119.38 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U5"
-			(at 130.81 113.03 0)
+			(at 130.81 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7371,7 +8074,7 @@
 			)
 		)
 		(property "Value" "PESD2CANFD24V-T"
-			(at 130.81 115.57 0)
+			(at 130.81 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7381,7 +8084,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 130.81 118.11 0)
+			(at 130.81 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7392,7 +8095,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 119.38 0)
+			(at 130.81 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7402,12 +8105,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 119.38 0)
+			(at 130.81 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "PESD2CANFD24V-TR"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C552486"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -7431,7 +8167,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 265.43 63.5 90)
+		(at 265.43 41.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7440,11 +8176,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5cd23d96-e74c-5524-b84d-486491a4113d")
-		(property "Manufacturer" "Murata" (at 265.43 63.5 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 265.43 63.5 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 265.43 63.5 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C411"
-			(at 265.43 58.42 90)
+			(at 265.43 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7454,7 +8187,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 265.43 60.96 90)
+			(at 265.43 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7464,7 +8197,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 265.43 63.5 90)
+			(at 265.43 41.91 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7475,7 +8208,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 63.5 0)
+			(at 265.43 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7485,12 +8218,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 63.5 0)
+			(at 265.43 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 265.43 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 265.43 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 265.43 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -7520,9 +8286,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67056e10-363d-5e61-9d78-aa9cafd4bb63")
-		(property "Manufacturer" "Yageo" (at 374.65 279.4 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-07100KL" (at 374.65 279.4 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116674" (at 374.65 279.4 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R434"
 			(at 374.65 274.32 90)
 			(show_name no)
@@ -7574,6 +8337,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 374.65 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-07100KL"
+			(at 374.65 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116674"
+			(at 374.65 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f4e4b0d1-9437-4fbf-b0fa-fcd11d09319f")
 		)
@@ -7600,9 +8396,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71d8d640-85c1-5aa4-950c-ddd4d9a283a5")
-		(property "Manufacturer" "Murata" (at 157.48 295.91 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 157.48 295.91 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 157.48 295.91 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C419"
 			(at 157.48 290.83 90)
 			(show_name no)
@@ -7654,6 +8447,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 157.48 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 157.48 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 157.48 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eab13957-6171-4bab-9416-f089f5222da7")
 		)
@@ -7680,9 +8506,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7463c0a1-c7fc-58cc-a6be-766a24a9d84f")
-		(property "Manufacturer" "Murata" (at 64.77 295.91 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 64.77 295.91 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 64.77 295.91 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C418"
 			(at 64.77 290.83 90)
 			(show_name no)
@@ -7734,6 +8557,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 64.77 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 64.77 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 64.77 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b423d72f-95ef-4607-9c4d-191cc18d036f")
 		)
@@ -7751,7 +8607,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 474.98 39.37 0)
+		(at 474.98 17.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7761,7 +8617,7 @@
 		(dnp no)
 		(uuid "7ef29053-1a73-567a-8a2f-851464cfff2c")
 		(property "Reference" "#FLG0410"
-			(at 474.98 34.29 0)
+			(at 474.98 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7771,7 +8627,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 474.98 36.83 0)
+			(at 474.98 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7781,7 +8637,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 474.98 39.37 0)
+			(at 474.98 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7792,7 +8648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 474.98 39.37 0)
+			(at 474.98 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7802,7 +8658,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 474.98 39.37 0)
+			(at 474.98 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7824,21 +8680,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 397.51 119.38 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 397.51 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84d4314a-da7a-50eb-b4f9-ca4348ea9c28")
-		(property "Manufacturer" "Hanxia" (at 397.51 119.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "HX PZ2.54-1x2P ZZ" (at 397.51 119.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C32713268" (at 397.51 119.38 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "JP412"
-			(at 397.51 114.3 0)
+			(at 397.51 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7848,7 +8701,7 @@
 			)
 		)
 		(property "Value" "Termination"
-			(at 397.51 116.84 0)
+			(at 397.51 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7857,19 +8710,9 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 397.51 119.38 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 397.51 64.77 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7878,8 +8721,20 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 397.51 119.38 0)
+		(property "Datasheet" ""
+			(at 397.51 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 397.51 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7905,7 +8760,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 201.93 54.61 0)
+		(at 201.93 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7914,9 +8769,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b7a2dc6-d4cb-5830-8773-7ff14568dcc9")
-		(property "Manufacturer" "Molex" (at 201.93 54.61 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "J401"
-			(at 201.93 46.99 0)
+			(at 201.93 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7926,7 +8780,7 @@
 			)
 		)
 		(property "Value" "CAN 1"
-			(at 201.93 49.53 0)
+			(at 201.93 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7935,8 +8789,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_SL_171971-0003_1x03_P2.54mm_Vertical"
-			(at 201.93 52.07 0)
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
+			(at 201.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7947,7 +8801,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 54.61 0)
+			(at 201.93 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7957,7 +8811,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 54.61 0)
+			(at 201.93 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7966,8 +8820,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Molex"
+			(at 201.93 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "MPN" "171971-0003"
-			(at 201.93 52.07 0)
+			(at 201.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7997,7 +8862,7 @@
 	)
 	(symbol
 		(lib_id "P4-Power-and-Functions-Aux-Board:TCAN1042V-Q1")
-		(at 64.77 119.38 0)
+		(at 64.77 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8006,11 +8871,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d82dd94-f2cc-5845-9218-e54440ca3d49")
-		(property "Manufacturer" "Texas Instruments" (at 64.77 119.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "TCAN1042VDRQ1" (at 64.77 119.38 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C485806" (at 64.77 119.38 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U1"
-			(at 64.77 110.49 0)
+			(at 64.77 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8020,7 +8882,7 @@
 			)
 		)
 		(property "Value" "TCAN1042VDRQ1"
-			(at 64.77 113.03 0)
+			(at 64.77 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8030,7 +8892,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 64.77 115.57 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8041,7 +8903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 119.38 0)
+			(at 64.77 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8051,12 +8913,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 119.38 0)
+			(at 64.77 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 64.77 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "TCAN1042VDRQ1"
+			(at 64.77 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C485806"
+			(at 64.77 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -8095,7 +8990,7 @@
 	)
 	(symbol
 		(lib_id "P4-Power-and-Functions-Aux-Board:BM04B-GHS-TBT")
-		(at 204.47 190.5 0)
+		(at 207.01 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8104,10 +8999,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90713bb8-57a9-5b95-bf29-ea145baf9165")
-		(property "Manufacturer" "JST" (at 204.47 190.5 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C161692" (at 204.47 190.5 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "J3"
-			(at 204.47 180.34 0)
+			(at 207.01 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8117,7 +9010,7 @@
 			)
 		)
 		(property "Value" "RS485"
-			(at 204.47 182.88 0)
+			(at 207.01 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8127,7 +9020,7 @@
 			)
 		)
 		(property "Footprint" "P4-Power-and-Functions-Aux-Board:JST_BM04B-GHS-TBT_Vertical"
-			(at 204.47 185.42 0)
+			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8138,7 +9031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 190.5 0)
+			(at 207.01 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8148,7 +9041,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 204.47 190.5 0)
+			(at 207.01 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8157,8 +9050,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JST"
+			(at 207.01 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C161692"
+			(at 207.01 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "MPN" "BM04B-GHS-TBT(LF)(SN)"
-			(at 204.47 185.42 0)
+			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8197,7 +9112,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 265.43 195.58 90)
+		(at 267.97 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8206,11 +9121,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "912c3bd3-87b4-5112-b82a-14b42219bef0")
-		(property "Manufacturer" "Murata" (at 265.43 195.58 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GRM21BR71A106KE51L" (at 265.43 195.58 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C86038" (at 265.43 195.58 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C5"
-			(at 265.43 190.5 90)
+			(at 267.97 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8220,7 +9132,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 265.43 193.04 90)
+			(at 267.97 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8230,7 +9142,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 265.43 195.58 90)
+			(at 267.97 147.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8241,7 +9153,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 195.58 0)
+			(at 267.97 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8251,12 +9163,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 195.58 0)
+			(at 267.97 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 267.97 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71A106KE51L"
+			(at 267.97 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C86038"
+			(at 267.97 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -8286,9 +9231,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "930fbc91-1698-5269-accc-4fe3fca8e849")
-		(property "Manufacturer" "Yageo" (at 374.65 295.91 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-07100KL" (at 374.65 295.91 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116674" (at 374.65 295.91 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R435"
 			(at 374.65 290.83 90)
 			(show_name no)
@@ -8340,6 +9282,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 374.65 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-07100KL"
+			(at 374.65 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116674"
+			(at 374.65 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1f8b85b2-0ce2-4dbe-aa9c-98f2668c61c1")
 		)
@@ -8366,9 +9341,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b3cbe2d-874b-562c-a6c1-dfa5f3df8f7c")
-		(property "Manufacturer" "Yageo" (at 302.26 297.18 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 302.26 297.18 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 302.26 297.18 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R427"
 			(at 302.26 292.1 90)
 			(show_name no)
@@ -8420,6 +9392,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 302.26 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 302.26 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 302.26 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e6e07d06-7076-428f-9685-b82b16b79ac5")
 		)
@@ -8437,7 +9442,7 @@
 	)
 	(symbol
 		(lib_id "P4-Power-and-Functions-Aux-Board:SM712.TCT")
-		(at 134.62 187.96 0)
+		(at 137.16 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8446,11 +9451,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cbc86f9-db52-59cc-b289-372f30aa4008")
-		(property "Manufacturer" "Semtech" (at 134.62 187.96 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "SM712.TCT" (at 134.62 187.96 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C12067" (at 134.62 187.96 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U3"
-			(at 134.62 182.88 0)
+			(at 137.16 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8460,7 +9462,7 @@
 			)
 		)
 		(property "Value" "SM712.TCT"
-			(at 134.62 185.42 0)
+			(at 137.16 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8470,7 +9472,7 @@
 			)
 		)
 		(property "Footprint" "P4-Power-and-Functions-Aux-Board:SM712.TCT"
-			(at 134.62 187.96 0)
+			(at 137.16 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8481,7 +9483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 187.96 0)
+			(at 137.16 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8491,7 +9493,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 134.62 187.96 0)
+			(at 137.16 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8500,8 +9502,41 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Semtech"
+			(at 137.16 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "SM712.TCT"
+			(at 137.16 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C12067"
+			(at 137.16 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "MF" "Semtech Corporation"
-			(at 134.62 189.484 0)
+			(at 137.16 141.224 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8512,7 +9547,7 @@
 			)
 		)
 		(property "PACKAGE" "SOT-23 Semtech"
-			(at 134.62 191.008 0)
+			(at 137.16 142.748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8523,7 +9558,7 @@
 			)
 		)
 		(property "PRICE" "None"
-			(at 134.62 192.532 0)
+			(at 137.16 144.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8534,7 +9569,7 @@
 			)
 		)
 		(property "MP" "SM712.TCT"
-			(at 134.62 194.056 0)
+			(at 137.16 145.796 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8545,7 +9580,7 @@
 			)
 		)
 		(property "AVAILABILITY" "In Stock"
-			(at 134.62 195.58 0)
+			(at 137.16 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +9610,7 @@
 	)
 	(symbol
 		(lib_id "P4-Power-and-Functions-Aux-Board:TCAN1042V-Q1")
-		(at 64.77 54.61 0)
+		(at 64.77 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8584,11 +9619,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0444c7b-19b0-50b9-a284-df682b14d07e")
-		(property "Manufacturer" "Texas Instruments" (at 64.77 54.61 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "TCAN1042VDRQ1" (at 64.77 54.61 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C485806" (at 64.77 54.61 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U4"
-			(at 64.77 45.72 0)
+			(at 64.77 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8598,7 +9630,7 @@
 			)
 		)
 		(property "Value" "TCAN1042VDRQ1"
-			(at 64.77 48.26 0)
+			(at 64.77 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8608,7 +9640,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 64.77 50.8 0)
+			(at 64.77 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,7 +9651,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 54.61 0)
+			(at 64.77 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8629,12 +9661,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 54.61 0)
+			(at 64.77 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 64.77 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "TCAN1042VDRQ1"
+			(at 64.77 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C485806"
+			(at 64.77 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -8673,7 +9738,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 265.43 45.72 90)
+		(at 265.43 24.13 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8682,11 +9747,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abbf6ef2-946c-5d17-a4a3-134722bf48ee")
-		(property "Manufacturer" "Murata" (at 265.43 45.72 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 265.43 45.72 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 265.43 45.72 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C410"
-			(at 265.43 40.64 90)
+			(at 265.43 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8696,7 +9758,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 265.43 43.18 90)
+			(at 265.43 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8706,7 +9768,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 265.43 45.72 90)
+			(at 265.43 24.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8717,7 +9779,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 45.72 0)
+			(at 265.43 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8727,12 +9789,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 45.72 0)
+			(at 265.43 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 265.43 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 265.43 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 265.43 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -8752,21 +9847,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 397.51 185.42 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 400.05 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0d0d050-718c-50d1-a1fb-6466c1c751bf")
-		(property "Manufacturer" "Hanxia" (at 397.51 185.42 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "HX PZ2.54-1x2P ZZ" (at 397.51 185.42 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C32713268" (at 397.51 185.42 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "JP413"
-			(at 397.51 180.34 0)
+			(at 400.05 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8776,7 +9868,7 @@
 			)
 		)
 		(property "Value" "Termination"
-			(at 397.51 182.88 0)
+			(at 400.05 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8785,19 +9877,9 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 397.51 185.42 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 400.05 137.16 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8806,8 +9888,20 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 397.51 185.42 0)
+		(property "Datasheet" ""
+			(at 400.05 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 400.05 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8842,9 +9936,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3f2eaba-66a7-594a-b110-d36031126a4f")
-		(property "Manufacturer" "Yageo" (at 240.03 280.67 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 240.03 280.67 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 240.03 280.67 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R422"
 			(at 240.03 275.59 90)
 			(show_name no)
@@ -8896,6 +9987,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 240.03 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 240.03 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 240.03 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "adedcbc2-baf0-4d1f-b6d5-6937d6d48b36")
 		)
@@ -8922,9 +10046,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b44d4efe-d110-589d-b7c2-5cf4d559e5f4")
-		(property "Manufacturer" "Yageo" (at 240.03 297.18 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 240.03 297.18 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 240.03 297.18 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R423"
 			(at 240.03 292.1 90)
 			(show_name no)
@@ -8976,6 +10097,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 240.03 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 240.03 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 240.03 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4189cf1a-3d66-4678-8332-d0ce937c8600")
 		)
@@ -8993,7 +10147,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 328.93 49.53 90)
+		(at 328.93 27.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9002,11 +10156,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8bdd858-a6ad-5ef1-96a9-c9c81bcee1a1")
-		(property "Manufacturer" "Yageo" (at 328.93 49.53 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC1206FR-07120RL" (at 328.93 49.53 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C229293" (at 328.93 49.53 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R411"
-			(at 328.93 44.45 90)
+			(at 328.93 22.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9016,7 +10167,7 @@
 			)
 		)
 		(property "Value" "120R 1%"
-			(at 328.93 46.99 90)
+			(at 328.93 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9026,7 +10177,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 328.93 49.53 90)
+			(at 328.93 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9037,7 +10188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 328.93 49.53 0)
+			(at 328.93 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9047,12 +10198,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 328.93 49.53 0)
+			(at 328.93 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 328.93 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC1206FR-07120RL"
+			(at 328.93 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C229293"
+			(at 328.93 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -9082,9 +10266,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb960f5e-8e49-5e5b-9380-305dc4b6347e")
-		(property "Manufacturer" "Yageo" (at 240.03 265.43 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 240.03 265.43 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 240.03 265.43 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R421"
 			(at 240.03 260.35 90)
 			(show_name no)
@@ -9136,6 +10317,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 240.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 240.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 240.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85a99707-f3b5-4801-a47c-6ce9c732e88b")
 		)
@@ -9162,7 +10376,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c086431e-35a9-5edc-9e73-c94d971ae625")
-		(property "Manufacturer" "Molex" (at 90.17 375.92 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "J410"
 			(at 90.17 355.6 0)
 			(show_name no)
@@ -9211,6 +10424,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Molex"
+			(at 90.17 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -9275,7 +10499,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 201.93 119.38 0)
+		(at 201.93 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9284,9 +10508,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c16fecef-a269-5399-9fac-a0424a2846df")
-		(property "Manufacturer" "Molex" (at 201.93 119.38 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "J402"
-			(at 201.93 111.76 0)
+			(at 201.93 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9296,7 +10519,7 @@
 			)
 		)
 		(property "Value" "CAN 2"
-			(at 201.93 114.3 0)
+			(at 201.93 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9305,8 +10528,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_SL_171971-0003_1x03_P2.54mm_Vertical"
-			(at 201.93 116.84 0)
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
+			(at 201.93 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9317,7 +10540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 119.38 0)
+			(at 201.93 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9327,7 +10550,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 119.38 0)
+			(at 201.93 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9336,8 +10559,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Molex"
+			(at 201.93 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "MPN" "171971-0003"
-			(at 201.93 116.84 0)
+			(at 201.93 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9376,9 +10610,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4fd80f4-441f-597f-838d-8e115821f260")
-		(property "Manufacturer" "Yageo" (at 374.65 247.65 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-07100KL" (at 374.65 247.65 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C116674" (at 374.65 247.65 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R432"
 			(at 374.65 242.57 90)
 			(show_name no)
@@ -9430,6 +10661,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 374.65 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-07100KL"
+			(at 374.65 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C116674"
+			(at 374.65 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d51a585-7e44-4837-a94e-af3d049752d7")
 		)
@@ -9456,9 +10720,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5ea1fa9-42ba-5876-bbb4-d9a147d4d9f2")
-		(property "Manufacturer" "Nexperia" (at 157.48 267.97 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "74LVC125APW,118" (at 157.48 267.97 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C6059" (at 157.48 267.97 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U411"
 			(at 157.48 255.27 0)
 			(show_name no)
@@ -9507,6 +10768,39 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 157.48 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "74LVC125APW,118"
+			(at 157.48 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C6059"
+			(at 157.48 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -9572,9 +10866,6 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4523903-5de7-5ef8-b588-0492a2da4689")
-		(property "Manufacturer" "Yageo" (at 302.26 280.67 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "AC0603FR-0747KL" (at 302.26 280.67 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C111134" (at 302.26 280.67 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "R426"
 			(at 302.26 275.59 90)
 			(show_name no)
@@ -9626,6 +10917,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 302.26 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "AC0603FR-0747KL"
+			(at 302.26 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C111134"
+			(at 302.26 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3797949a-6860-406c-b1c6-f34ba3c000fa")
 		)
@@ -9642,21 +10966,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 397.51 54.61 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 397.51 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1febff7-6b7e-5431-b4bf-e49197b0d5b2")
-		(property "Manufacturer" "Hanxia" (at 397.51 54.61 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "HX PZ2.54-1x2P ZZ" (at 397.51 54.61 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C32713268" (at 397.51 54.61 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "JP411"
-			(at 397.51 49.53 0)
+			(at 397.51 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9666,7 +10987,7 @@
 			)
 		)
 		(property "Value" "Termination"
-			(at 397.51 52.07 0)
+			(at 397.51 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9675,19 +10996,9 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 397.51 54.61 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 397.51 33.02 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9696,8 +11007,20 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 397.51 54.61 0)
+		(property "Datasheet" ""
+			(at 397.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 397.51 38.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9723,7 +11046,7 @@
 	)
 	(symbol
 		(lib_id "P4-Power-and-Functions-Aux-Board:MAX3485AEASA+")
-		(at 64.77 187.96 0)
+		(at 67.31 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9732,11 +11055,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea298808-a363-5843-85d6-e318df19f798")
-		(property "Manufacturer" "Analog Devices (Maxim)" (at 64.77 187.96 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "MAX3485AEASA+T" (at 64.77 187.96 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C94609" (at 64.77 187.96 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "U2"
-			(at 64.77 170.18 0)
+			(at 67.31 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9746,7 +11066,7 @@
 			)
 		)
 		(property "Value" "MAX3485AEASA+"
-			(at 64.77 172.72 0)
+			(at 67.31 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9756,7 +11076,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 64.77 175.26 0)
+			(at 67.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9767,7 +11087,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 187.96 0)
+			(at 67.31 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9777,12 +11097,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 187.96 0)
+			(at 67.31 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices (Maxim)"
+			(at 67.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "MAX3485AEASA+T"
+			(at 67.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C94609"
+			(at 67.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -9821,7 +11174,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 265.43 128.27 90)
+		(at 265.43 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9830,11 +11183,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f289f08d-2c86-531b-a5d1-949db6b58143")
-		(property "Manufacturer" "Murata" (at 265.43 128.27 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "GCM188R71C104KA37D" (at 265.43 128.27 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C184760" (at 265.43 128.27 0) (hide yes) (effects (font (size 1 1))))
 		(property "Reference" "C413"
-			(at 265.43 123.19 90)
+			(at 265.43 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9844,7 +11194,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 265.43 125.73 90)
+			(at 265.43 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9854,7 +11204,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 265.43 128.27 90)
+			(at 265.43 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9865,7 +11215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 128.27 0)
+			(at 265.43 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9875,12 +11225,45 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 128.27 0)
+			(at 265.43 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 265.43 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71C104KA37D"
+			(at 265.43 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C184760"
+			(at 265.43 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -9899,31 +11282,4 @@
 			)
 		)
 	)
-
-	(symbol (lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem") (at 75 300 0) (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no) (uuid "39bdc644-eb43-5b0d-aee4-71763eb02929")
-		(property "Reference" "JP414" (at 75 297.46 0) (effects (font (size 1 1))))
-		(property "Value" "JP411 shunt" (at 75 300 0) (effects (font (size 1 1))))
-		(property "Footprint" "" (at 75 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "XKB Connection" (at 75 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "X2541-A1NIB" (at 75 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C2938578" (at 75 300 0) (hide yes) (effects (font (size 1 1))))
-		(instances (project "P4-Power-and-Functions-Aux-Board" (path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/cbc4d441-1c7a-5870-85a8-d36c35374eec" (reference "JP414") (unit 1)))))
-
-	(symbol (lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem") (at 125 300 0) (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no) (uuid "3abdc7d7-ec43-5ca2-afe4-730d4bb03dee")
-		(property "Reference" "JP415" (at 125 297.46 0) (effects (font (size 1 1))))
-		(property "Value" "JP412 shunt" (at 125 300 0) (effects (font (size 1 1))))
-		(property "Footprint" "" (at 125 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "XKB Connection" (at 125 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "X2541-A1NIB" (at 125 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C2938578" (at 125 300 0) (hide yes) (effects (font (size 1 1))))
-		(instances (project "P4-Power-and-Functions-Aux-Board" (path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/cbc4d441-1c7a-5870-85a8-d36c35374eec" (reference "JP415") (unit 1)))))
-
-	(symbol (lib_id "P4-Power-and-Functions-Aux-Board:AssemblyItem") (at 175 300 0) (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no) (uuid "3bbdc96a-ed43-5e37-a8e4-67ec4cb03f87")
-		(property "Reference" "JP416" (at 175 297.46 0) (effects (font (size 1 1))))
-		(property "Value" "JP413 shunt" (at 175 300 0) (effects (font (size 1 1))))
-		(property "Footprint" "" (at 175 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "XKB Connection" (at 175 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "X2541-A1NIB" (at 175 300 0) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC" "C2938578" (at 175 300 0) (hide yes) (effects (font (size 1 1))))
-		(instances (project "P4-Power-and-Functions-Aux-Board" (path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/cbc4d441-1c7a-5870-85a8-d36c35374eec" (reference "JP416") (unit 1)))))
 )
