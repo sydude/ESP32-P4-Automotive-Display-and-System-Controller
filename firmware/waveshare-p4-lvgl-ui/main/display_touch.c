@@ -1,3 +1,4 @@
+#include "rotary_switches.h"
 #include "ui/basicrace1920x480v1.h"
 #include "brightness_control.h"
 #include "soc/soc_caps.h"
@@ -274,10 +275,23 @@ static void start_gui(void)
     basicrace1920x480v1_init(NULL);
 
     // Display the startup screen first.
+    /*
     lv_obj_t *screen = startup_screen_create();
     assert(screen);
     lv_screen_load(screen);
     begin_startup_sequence(screen);
+    */
+
+    // Load the Bronco development screen directly.
+    lv_obj_t *screen = screen_bronco_create();
+    assert(screen);
+    rotary_switches_init(screen);
+    lv_subject_set_int(haltech_rotary_1_angle, 90);
+    lv_subject_set_int(haltech_rotary_2_angle, 180);
+    lv_subject_set_int(haltech_rotary_3_angle, 270);
+    lv_screen_load(screen);
+    brightness_control_set(75);
+    brightness_control_attach(screen);
 
     lv_indev_t *input = lv_indev_create();
     assert(input);
@@ -285,7 +299,8 @@ static void start_gui(void)
     lv_indev_set_display(input, display);
     lv_indev_set_read_cb(input, read_touch);
     lvgl_port_unlock();
-    ESP_LOGI(TAG, "LVGL Pro startup screen loaded: landscape 1920x480; 46080-byte draw and rotation buffers");
+    ESP_LOGI(TAG, "LVGL Pro Bronco screen loaded: landscape 1920x480; 46080-byte draw and rotation buffers");
+    // ESP_LOGI(TAG, "LVGL Pro startup screen loaded: landscape 1920x480; 46080-byte draw and rotation buffers");
 }
 
 void display_touch_init(void)

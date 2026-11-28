@@ -1,4 +1,5 @@
 #include "display_touch.h"
+#include "rotary_switches.h"
 
 void app_main(void)
 {
@@ -20,4 +21,5 @@ void app_main(void)
     start_gui();
     */    
    display_touch_init();
+   rotary_switches_start_test();
 }

@@ -12,10 +12,13 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/fonts/font_dash_item_14_data.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/font_default_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/amber_lights_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/images/black_haltech_knob_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/notch_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/raptor_front_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/raptor_rear_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/rear_lights_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/images/red_haltech_knob_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/images/rotary_plate_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/screen_1_bg_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/screen_1_logo_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/startup_svt_logo_data.c
@@ -29,5 +32,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/images/svt_switch_4_on_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/svt_switches_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/wide_lights_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/images/yellow_haltech_knob_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/screen_bronco/screen_bronco_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/screen_main/screen_main_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/startup_screen/startup_screen_gen.c)

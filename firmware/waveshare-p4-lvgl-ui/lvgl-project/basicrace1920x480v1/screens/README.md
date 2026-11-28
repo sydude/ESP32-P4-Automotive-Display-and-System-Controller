@@ -16,10 +16,10 @@ generates a `<name>_create()` function.
 <!-- home.xml -->
 <screen>
   <view flex_flow="column">
-    <my_header label="Main menu"/>
+    <my_header label="Main menu" />
     <lv_button>
-      <lv_label text="Settings"/>
-      <screen_load_event screen="settings" trigger="clicked" anim_type="fade"/>
+      <lv_label text="Settings" />
+      <screen_load_event screen="settings" trigger="clicked" anim_type="fade" />
     </lv_button>
   </view>
 </screen>
