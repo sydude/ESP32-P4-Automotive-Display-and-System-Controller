@@ -37,10 +37,11 @@ static lv_obj_t *slider;
 static lv_obj_t *percent_label;
 static lv_obj_t *status_label;
 static lv_timer_t *update_timer;
+
+#ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
 static lv_timer_t *save_timer;
 static int pending_percent;
 
-#ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
 static void load_preference(void)
 {
     saved_percent = -1;
@@ -234,13 +235,14 @@ static void update_brightness(lv_timer_t *timer)
 
 static void save_timer_expired(lv_timer_t *timer)
 {
-    save_timer = lv_timer_create(save_timer_expired, BRIGHTNESS_SAVE_DELAY_MS, NULL);
-    if (!save_timer) {
-        ESP_LOGE(TAG, "Could not allocate brightness save timer");
-        return;
-    }
     lv_timer_pause(timer);
     save_preference(pending_percent);
+}
+
+static void slider_pressed(lv_event_t *event)
+{
+    (void)event;
+    lv_timer_pause(save_timer);
 }
 
 static void slider_released(lv_event_t *event)
@@ -266,6 +268,12 @@ static void screen_deleted(lv_event_t *event)
         lv_timer_delete(update_timer);
         update_timer = NULL;
     }
+#ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
+    if (save_timer) {
+        lv_timer_delete(save_timer);
+        save_timer = NULL;
+    }
+#endif
     slider = percent_label = status_label = NULL;
 }
 
@@ -305,6 +313,13 @@ void brightness_control_attach(lv_obj_t *screen)
         ESP_LOGE(TAG, "Could not allocate brightness timer");
         return;
     }
+    save_timer = lv_timer_create(save_timer_expired, BRIGHTNESS_SAVE_DELAY_MS, NULL);
+    if (!save_timer) {
+        ESP_LOGE(TAG, "Could not allocate brightness save timer");
+        return;
+    }
+    lv_timer_pause(save_timer);
+    lv_obj_add_event_cb(slider, slider_pressed, LV_EVENT_PRESSED, NULL);
     lv_obj_add_event_cb(slider, slider_released, LV_EVENT_RELEASED, NULL);
     lv_obj_add_event_cb(slider, slider_released, LV_EVENT_PRESS_LOST, NULL);
 #endif
