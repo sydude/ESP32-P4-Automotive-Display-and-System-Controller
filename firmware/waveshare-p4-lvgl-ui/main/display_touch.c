@@ -290,7 +290,7 @@ static void start_gui(void)
     lv_subject_set_int(haltech_rotary_2_angle, 180);
     lv_subject_set_int(haltech_rotary_3_angle, 270);
     lv_screen_load(screen);
-    brightness_control_set(75);
+    brightness_control_restore();
     brightness_control_attach(screen);
 
     lv_indev_t *input = lv_indev_create();

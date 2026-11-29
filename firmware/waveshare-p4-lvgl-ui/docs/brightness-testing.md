@@ -44,7 +44,7 @@ On November 8, 2026, a temporary standalone test confirmed visible dimming on th
 LCD using `0xAB` followed by `0xAA`.
 
 The app reuses the existing 100 kHz bus after panel and touch initialization.
-It probes `0x45`, registers the device, and requests 75% on startup. It skips the
+It probes `0x45`, registers the device, and holds the backlight at 0% until reveal. It skips the
 apply write if the level write fails and records the new percentage only when
 both writes succeed.
 
@@ -52,9 +52,9 @@ both writes succeed.
 
 XML owns the card, 10–100 slider, percent binding, stable widget names, and
 `subject_brightness` (default 75). Firmware code in `main/brightness_control.c`
-attaches after `screen_main_create()` under the LVGL lock. No hardware callbacks
+attaches to the Bronco or Raptor screen under the LVGL lock. No hardware callbacks
 live in generated code, so future generation preserves the integration.
-The right-side layout described in the hardware validation below was an earlier revision. The current generated screen centers the brightness card.
+Both startup paths apply the stored brightness before attaching the slider.
 
 A 50 ms LVGL timer coalesces rapid slider changes, skips repeated values, clamps
 again in firmware, and performs two synchronous writes with a 20 ms timeout per write.
@@ -68,7 +68,11 @@ means the controller acknowledged the transaction; it is not optical feedback
 or register readback. On update failure, the slider is disabled, the last
 successfully sent percent is restored, an error appears, and retries stop.
 If initialization fails, the label says `Unavailable`; display/touch continue.
-Reboot retries initialization. Values are not saved to flash.
+Reboot retries initialization. On release, the firmware applies any final change
+and commits the percentage to the `brightness` key in the `display` NVS namespace.
+A missing or out-of-range value gives a 75% reveal. A storage error is logged
+and the slider continues to control the panel. An interrupted drag leaves the
+previously saved setting available on the next boot.
 
 ## Regeneration contract
 
@@ -114,9 +118,10 @@ python3 tests/test_ui_sync.py
 ```
 
 These compile the actual firmware handler, copied C UI, fonts, and LVGL 9.6
-sources. Only the I2C functions and logging are replaced by host stubs. Scenarios
+sources. The host stubs provide I2C, NVS, logging, and diagnostic task scheduling. Scenarios
 cover pointer dragging, bounds, percent binding, exact payloads, duplicate-write
-suppression, coalescing, startup probe/write failures, failed updates without a
+suppression, restoration across startup, storage failures, coalescing, startup
+probe/write failures, failed updates without a
 retry storm, and timer cleanup on screen deletion. They do not exercise DSI,
 GT9271, electrical bus behavior, or the physical backlight.
 
@@ -173,14 +178,15 @@ idf.py -p YOUR_PORT flash monitor
 ```
 
 1. Confirm the existing landscape background and orientation remain correct.
-   The brightness card should show **75%**. Confirm the GT9271 ID
-   log and `Backlight I2C OK: 75%, 0x45: AB 40 then AA 01`.
+   The brightness card should show the last saved value, or **75%** on first boot.
+   Confirm the GT9271 ID and matching backlight percentage in the serial log.
 2. Drag slowly to **10%**, **50%**, **75%**, and **100%**. Check visible dimming,
    label tracking, correct finger direction, and reaching both endpoints.
 3. Drag rapidly back and forth for 30 seconds, release at each end, and verify
    the final brightness settles correctly, touch stays responsive, and no I2C
    errors, freezes, flicker, or resets occur. Tap several track positions too.
-4. Power-cycle: it should return to **75%**. Settings intentionally do not persist.
+4. Release the slider at **35%** and power-cycle. The reveal and slider should
+   both return to **35%**. Power-cycle again to verify the startup 0% was never saved.
 5. If brightness is unavailable or a write fails, capture the log and confirm
    the UI remains alive. Do not unplug or alter the powered display to force a
    failure; desktop tests cover those paths without risking the hardware.
