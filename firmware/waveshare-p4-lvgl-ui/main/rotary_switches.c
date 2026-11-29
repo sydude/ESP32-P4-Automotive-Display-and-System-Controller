@@ -26,6 +26,7 @@ void rotary_switches_init(lv_obj_t *screen)
         lv_subject_add_observer_obj(haltech_rotary_3_angle, knob_rotation_cb, red, NULL);
 }
 
+// void rotary_switch_set_position(int position);
 void rotary_switch_set_position(int position)
 {
     if (position < 1 || position > 12)

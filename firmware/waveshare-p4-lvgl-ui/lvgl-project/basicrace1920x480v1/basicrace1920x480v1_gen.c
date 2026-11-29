@@ -58,71 +58,71 @@ static uint32_t basicrace1920x480v1_target = BASICRACE1920X480V1_COMPILE_TARGET;
  *----------------*/
 
 lv_font_t * font_default;
-extern lv_font_t font_default_data;
+extern lv_font_t font_default_target1_data;
 lv_font_t * font_bold_20;
-extern lv_font_t font_bold_20_data;
+extern lv_font_t font_bold_20_target1_data;
 lv_font_t * font_bold_36;
-extern lv_font_t font_bold_36_data;
+extern lv_font_t font_bold_36_target1_data;
 lv_font_t * font_body_symbols;
-extern lv_font_t font_body_symbols_data;
+extern lv_font_t font_body_symbols_target1_data;
 lv_font_t * font_body;
-extern lv_font_t font_body_data;
+extern lv_font_t font_body_target1_data;
 lv_font_t * font_dash_category_18;
-extern lv_font_t font_dash_category_18_data;
+extern lv_font_t font_dash_category_18_target1_data;
 lv_font_t * font_dash_category_14;
-extern lv_font_t font_dash_category_14_data;
+extern lv_font_t font_dash_category_14_target1_data;
 lv_font_t * font_dash_item_14;
-extern lv_font_t font_dash_item_14_data;
+extern lv_font_t font_dash_item_14_target1_data;
 
 /*----------------
  * Images
  *----------------*/
 
-/* Targets: any */
+/* Targets: target1 */
 const void * screen_1_bg = NULL;
-extern const void * screen_1_bg_data;
+extern const void * screen_1_bg_target1_data;
 const void * notch = NULL;
-extern const void * notch_data;
+extern const void * notch_target1_data;
 const void * startup_svt_logo = NULL;
-extern const void * startup_svt_logo_data;
+extern const void * startup_svt_logo_target1_data;
 const void * screen_1_logo = NULL;
-extern const void * screen_1_logo_data;
+extern const void * screen_1_logo_target1_data;
 const void * raptor_front = NULL;
-extern const void * raptor_front_data;
+extern const void * raptor_front_target1_data;
 const void * raptor_rear = NULL;
-extern const void * raptor_rear_data;
+extern const void * raptor_rear_target1_data;
 const void * rear_lights = NULL;
-extern const void * rear_lights_data;
+extern const void * rear_lights_target1_data;
 const void * wide_lights = NULL;
-extern const void * wide_lights_data;
+extern const void * wide_lights_target1_data;
 const void * amber_lights = NULL;
-extern const void * amber_lights_data;
+extern const void * amber_lights_target1_data;
 const void * svt_switches = NULL;
-extern const void * svt_switches_data;
+extern const void * svt_switches_target1_data;
 const void * svt_switch_1_on = NULL;
-extern const void * svt_switch_1_on_data;
+extern const void * svt_switch_1_on_target1_data;
 const void * svt_switch_2_on = NULL;
-extern const void * svt_switch_2_on_data;
+extern const void * svt_switch_2_on_target1_data;
 const void * svt_switch_3_on = NULL;
-extern const void * svt_switch_3_on_data;
+extern const void * svt_switch_3_on_target1_data;
 const void * svt_switch_4_on = NULL;
-extern const void * svt_switch_4_on_data;
+extern const void * svt_switch_4_on_target1_data;
 const void * svt_switch_1_off = NULL;
-extern const void * svt_switch_1_off_data;
+extern const void * svt_switch_1_off_target1_data;
 const void * svt_switch_2_off = NULL;
-extern const void * svt_switch_2_off_data;
+extern const void * svt_switch_2_off_target1_data;
 const void * svt_switch_3_off = NULL;
-extern const void * svt_switch_3_off_data;
+extern const void * svt_switch_3_off_target1_data;
 const void * svt_switch_4_off = NULL;
-extern const void * svt_switch_4_off_data;
+extern const void * svt_switch_4_off_target1_data;
 const void * rotary_plate = NULL;
-extern const void * rotary_plate_data;
+extern const void * rotary_plate_target1_data;
 const void * yellow_haltech_knob = NULL;
-extern const void * yellow_haltech_knob_data;
+extern const void * yellow_haltech_knob_target1_data;
 const void * red_haltech_knob = NULL;
-extern const void * red_haltech_knob_data;
+extern const void * red_haltech_knob_target1_data;
 const void * black_haltech_knob = NULL;
-extern const void * black_haltech_knob_data;
+extern const void * black_haltech_knob_target1_data;
 
 /*----------------
  * Global styles
@@ -175,56 +175,56 @@ void basicrace1920x480v1_init_gen(const char * asset_path)
      * Fonts
      *----------------*/
 
-    /* Targets: any */
+    /* Targets: target1 */
 
-    #if BASICRACE1920X480V1_CHECK_COMPILE_TARGET(BASICRACE1920X480V1_TARGET_ALL)
-    if (basicrace1920x480v1_check_target(BASICRACE1920X480V1_TARGET_ALL)) {
+    #if BASICRACE1920X480V1_CHECK_COMPILE_TARGET(BASICRACE1920X480V1_TARGET_TARGET1)
+    if (basicrace1920x480v1_check_target(BASICRACE1920X480V1_TARGET_TARGET1)) {
         if (!font_default) {
             /* font_default */
             /* get font 'font_default' from a C array */
-            font_default = &font_default_data;
+            font_default = &font_default_target1_data;
 
         }
         if (!font_bold_20) {
             /* font_bold_20 */
             /* get font 'font_bold_20' from a C array */
-            font_bold_20 = &font_bold_20_data;
+            font_bold_20 = &font_bold_20_target1_data;
 
         }
         if (!font_bold_36) {
             /* font_bold_36 */
             /* get font 'font_bold_36' from a C array */
-            font_bold_36 = &font_bold_36_data;
+            font_bold_36 = &font_bold_36_target1_data;
 
         }
         if (!font_body_symbols) {
             /* font_body_symbols */
             /* get font 'font_body_symbols' from a C array */
-            font_body_symbols = &font_body_symbols_data;
+            font_body_symbols = &font_body_symbols_target1_data;
 
         }
         if (!font_body) {
             /* font_body */
             /* get font 'font_body' from a C array */
-            font_body = &font_body_data;
+            font_body = &font_body_target1_data;
 
         }
         if (!font_dash_category_18) {
             /* font_dash_category_18 */
             /* get font 'font_dash_category_18' from a C array */
-            font_dash_category_18 = &font_dash_category_18_data;
+            font_dash_category_18 = &font_dash_category_18_target1_data;
 
         }
         if (!font_dash_category_14) {
             /* font_dash_category_14 */
             /* get font 'font_dash_category_14' from a C array */
-            font_dash_category_14 = &font_dash_category_14_data;
+            font_dash_category_14 = &font_dash_category_14_target1_data;
 
         }
         if (!font_dash_item_14) {
             /* font_dash_item_14 */
             /* get font 'font_dash_item_14' from a C array */
-            font_dash_item_14 = &font_dash_item_14_data;
+            font_dash_item_14 = &font_dash_item_14_target1_data;
 
         }
     }
@@ -234,96 +234,96 @@ void basicrace1920x480v1_init_gen(const char * asset_path)
      * Images
      *----------------*/
 
-    /* Targets: any */
-    #if BASICRACE1920X480V1_CHECK_COMPILE_TARGET(BASICRACE1920X480V1_TARGET_ALL)
-    if (basicrace1920x480v1_check_target(BASICRACE1920X480V1_TARGET_ALL)) {
+    /* Targets: target1 */
+    #if BASICRACE1920X480V1_CHECK_COMPILE_TARGET(BASICRACE1920X480V1_TARGET_TARGET1)
+    if (basicrace1920x480v1_check_target(BASICRACE1920X480V1_TARGET_TARGET1)) {
         /* screen_1_bg */
         if (!screen_1_bg) {
-            screen_1_bg = &screen_1_bg_data;
+            screen_1_bg = &screen_1_bg_target1_data;
         }
         /* notch */
         if (!notch) {
-            notch = &notch_data;
+            notch = &notch_target1_data;
         }
         /* startup_svt_logo */
         if (!startup_svt_logo) {
-            startup_svt_logo = &startup_svt_logo_data;
+            startup_svt_logo = &startup_svt_logo_target1_data;
         }
         /* screen_1_logo */
         if (!screen_1_logo) {
-            screen_1_logo = &screen_1_logo_data;
+            screen_1_logo = &screen_1_logo_target1_data;
         }
         /* raptor_front */
         if (!raptor_front) {
-            raptor_front = &raptor_front_data;
+            raptor_front = &raptor_front_target1_data;
         }
         /* raptor_rear */
         if (!raptor_rear) {
-            raptor_rear = &raptor_rear_data;
+            raptor_rear = &raptor_rear_target1_data;
         }
         /* rear_lights */
         if (!rear_lights) {
-            rear_lights = &rear_lights_data;
+            rear_lights = &rear_lights_target1_data;
         }
         /* wide_lights */
         if (!wide_lights) {
-            wide_lights = &wide_lights_data;
+            wide_lights = &wide_lights_target1_data;
         }
         /* amber_lights */
         if (!amber_lights) {
-            amber_lights = &amber_lights_data;
+            amber_lights = &amber_lights_target1_data;
         }
         /* svt_switches */
         if (!svt_switches) {
-            svt_switches = &svt_switches_data;
+            svt_switches = &svt_switches_target1_data;
         }
         /* svt_switch_1_on */
         if (!svt_switch_1_on) {
-            svt_switch_1_on = &svt_switch_1_on_data;
+            svt_switch_1_on = &svt_switch_1_on_target1_data;
         }
         /* svt_switch_2_on */
         if (!svt_switch_2_on) {
-            svt_switch_2_on = &svt_switch_2_on_data;
+            svt_switch_2_on = &svt_switch_2_on_target1_data;
         }
         /* svt_switch_3_on */
         if (!svt_switch_3_on) {
-            svt_switch_3_on = &svt_switch_3_on_data;
+            svt_switch_3_on = &svt_switch_3_on_target1_data;
         }
         /* svt_switch_4_on */
         if (!svt_switch_4_on) {
-            svt_switch_4_on = &svt_switch_4_on_data;
+            svt_switch_4_on = &svt_switch_4_on_target1_data;
         }
         /* svt_switch_1_off */
         if (!svt_switch_1_off) {
-            svt_switch_1_off = &svt_switch_1_off_data;
+            svt_switch_1_off = &svt_switch_1_off_target1_data;
         }
         /* svt_switch_2_off */
         if (!svt_switch_2_off) {
-            svt_switch_2_off = &svt_switch_2_off_data;
+            svt_switch_2_off = &svt_switch_2_off_target1_data;
         }
         /* svt_switch_3_off */
         if (!svt_switch_3_off) {
-            svt_switch_3_off = &svt_switch_3_off_data;
+            svt_switch_3_off = &svt_switch_3_off_target1_data;
         }
         /* svt_switch_4_off */
         if (!svt_switch_4_off) {
-            svt_switch_4_off = &svt_switch_4_off_data;
+            svt_switch_4_off = &svt_switch_4_off_target1_data;
         }
         /* rotary_plate */
         if (!rotary_plate) {
-            rotary_plate = &rotary_plate_data;
+            rotary_plate = &rotary_plate_target1_data;
         }
         /* yellow_haltech_knob */
         if (!yellow_haltech_knob) {
-            yellow_haltech_knob = &yellow_haltech_knob_data;
+            yellow_haltech_knob = &yellow_haltech_knob_target1_data;
         }
         /* red_haltech_knob */
         if (!red_haltech_knob) {
-            red_haltech_knob = &red_haltech_knob_data;
+            red_haltech_knob = &red_haltech_knob_target1_data;
         }
         /* black_haltech_knob */
         if (!black_haltech_knob) {
-            black_haltech_knob = &black_haltech_knob_data;
+            black_haltech_knob = &black_haltech_knob_target1_data;
         }
     }
     #endif
