@@ -6,7 +6,7 @@
 
 static void reveal_background(lv_timer_t *timer)
 {
-    brightness_control_set(75);
+    brightness_control_restore();
     lv_timer_delete(timer);
 }
 

@@ -7,6 +7,9 @@
 #ifdef CONFIG_BACKLIGHT_DIAGNOSTIC
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
+#else
+#include "nvs.h"
+#include "nvs_flash.h"
 #endif
 
 /* 8.8inch DSI LCD backlight protocol, verified on the panel.
@@ -18,20 +21,73 @@
 #define BACKLIGHT_APPLY_REGISTER 0xAA
 #define BACKLIGHT_TIMEOUT_MS 20
 #define BRIGHTNESS_UPDATE_MS 50
-#define BRIGHTNESS_DEFAULT 0
+#define BRIGHTNESS_DEFAULT 75
+#define BRIGHTNESS_MIN 10
+#define BRIGHTNESS_MAX 100
+#define NVS_NAMESPACE "display"
+#define NVS_KEY "brightness"
 
 static const char *TAG = "brightness";
 static i2c_master_dev_handle_t backlight;
 static esp_err_t backlight_error = ESP_ERR_INVALID_STATE;
 static int applied_percent = -1; /* Last successful transmit, not readback. */
+static int saved_percent = -1; /* No valid NVS value yet. */
 static lv_obj_t *slider;
 static lv_obj_t *percent_label;
 static lv_obj_t *status_label;
 static lv_timer_t *update_timer;
 
+#ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
+static void load_preference(void)
+{
+    saved_percent = -1;
+    nvs_handle_t handle;
+    esp_err_t err = nvs_flash_init();
+    if (err == ESP_OK) {
+        err = nvs_open(NVS_NAMESPACE, NVS_READONLY, &handle);
+    }
+    uint8_t percent;
+    if (err == ESP_OK) {
+        err = nvs_get_u8(handle, NVS_KEY, &percent);
+        nvs_close(handle);
+    }
+    if (err == ESP_OK) {
+        if (percent >= BRIGHTNESS_MIN && percent <= BRIGHTNESS_MAX) {
+            saved_percent = percent;
+        } else {
+            ESP_LOGW(TAG, "Ignoring invalid stored brightness %u%%", (unsigned)percent);
+        }
+    } else if (err != ESP_ERR_NVS_NOT_FOUND) {
+        ESP_LOGW(TAG, "Cannot load brightness: %s", esp_err_to_name(err));
+    }
+}
+
+static void save_preference(int percent)
+{
+    if (percent == saved_percent) {
+        return;
+    }
+    nvs_handle_t handle;
+    esp_err_t err = nvs_open(NVS_NAMESPACE, NVS_READWRITE, &handle);
+    if (err == ESP_OK) {
+        err = nvs_set_u8(handle, NVS_KEY, (uint8_t)percent);
+        if (err == ESP_OK) {
+            err = nvs_commit(handle);
+        }
+        nvs_close(handle);
+    }
+    if (err == ESP_OK) {
+        saved_percent = percent;
+    } else {
+        saved_percent = -1;
+        ESP_LOGW(TAG, "Cannot save brightness %d%%: %s", percent, esp_err_to_name(err));
+    }
+}
+#endif
+
 static int clamp_percent(int value)
 {
-    return value < 0 ? 0 : value > 100 ? 100 : value;
+    return value < 0 ? 0 : value > BRIGHTNESS_MAX ? BRIGHTNESS_MAX : value;
 }
 
 static esp_err_t write_percent(int percent)
@@ -63,6 +119,13 @@ esp_err_t brightness_control_set(int percent)
     }
 
     return write_percent(percent);
+}
+
+void brightness_control_restore(void)
+{
+    if (backlight_error == ESP_OK) {
+        backlight_error = brightness_control_set(saved_percent >= 0 ? saved_percent : BRIGHTNESS_DEFAULT);
+    }
 }
 
 #ifdef CONFIG_BACKLIGHT_DIAGNOSTIC
@@ -110,8 +173,9 @@ void brightness_control_init(i2c_master_bus_handle_t bus)
     }
 #ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
     if (backlight_error == ESP_OK) {
-        /* No off/zero step: keep the screen visible throughout startup. */
-        backlight_error = write_percent(BRIGHTNESS_DEFAULT);
+        /* Keep the panel dark until the first screen is ready. */
+        backlight_error = write_percent(0);
+        load_preference();
     }
 #endif
     if (backlight_error != ESP_OK) {
@@ -128,7 +192,7 @@ void brightness_control_init(i2c_master_bus_handle_t bus)
 static void show_failure(void)
 {
     lv_obj_add_state(slider, LV_STATE_DISABLED);
-    if (applied_percent >= 10) {
+    if (applied_percent >= BRIGHTNESS_MIN) {
         lv_subject_set_int(brightness_subject(), applied_percent);
         lv_label_set_text(status_label, "Write failed | Last sent value shown | Reboot to retry");
     } else {
@@ -138,15 +202,15 @@ static void show_failure(void)
 }
 
 #ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
-static void update_brightness(lv_timer_t *timer)
+static void apply_slider_value(void)
 {
-    (void)timer;
     /* This timer and read_touch run in the same LVGL task. No competing worker
      * can interrupt GT9271's status/point/clear transaction sequence.
      * The synchronous I2C master API also serializes bus transactions.
      */
-    int requested = clamp_percent(lv_subject_get_int(brightness_subject()));
-    if (requested != lv_subject_get_int(brightness_subject())) {
+    int requested = lv_subject_get_int(brightness_subject());
+    if (requested < BRIGHTNESS_MIN || requested > BRIGHTNESS_MAX) {
+        requested = requested < BRIGHTNESS_MIN ? BRIGHTNESS_MIN : BRIGHTNESS_MAX;
         lv_subject_set_int(brightness_subject(), requested);
     }
     if (requested == applied_percent) {
@@ -159,6 +223,24 @@ static void update_brightness(lv_timer_t *timer)
     }
 }
 
+static void update_brightness(lv_timer_t *timer)
+{
+    (void)timer;
+    apply_slider_value();
+}
+
+static void slider_released(lv_event_t *event)
+{
+    (void)event;
+    if (backlight_error != ESP_OK) {
+        return;
+    }
+    /* A short tap can finish before the 50 ms update timer runs. */
+    apply_slider_value();
+    if (backlight_error == ESP_OK) {
+        save_preference(applied_percent);
+    }
+}
 #endif
 
 static void screen_deleted(lv_event_t *event)
@@ -205,6 +287,9 @@ void brightness_control_attach(lv_obj_t *screen)
         lv_obj_add_state(slider, LV_STATE_DISABLED);
         lv_label_set_text(status_label, "Brightness updates unavailable | Reboot to retry");
         ESP_LOGE(TAG, "Could not allocate brightness timer");
+        return;
     }
+    lv_obj_add_event_cb(slider, slider_released, LV_EVENT_RELEASED, NULL);
+    lv_obj_add_event_cb(slider, slider_released, LV_EVENT_PRESS_LOST, NULL);
 #endif
 }
