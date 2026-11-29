@@ -21,6 +21,7 @@
 #define BACKLIGHT_APPLY_REGISTER 0xAA
 #define BACKLIGHT_TIMEOUT_MS 20
 #define BRIGHTNESS_UPDATE_MS 50
+#define BRIGHTNESS_SAVE_DELAY_MS 10000
 #define BRIGHTNESS_DEFAULT 75
 #define BRIGHTNESS_MIN 10
 #define BRIGHTNESS_MAX 100
@@ -36,6 +37,8 @@ static lv_obj_t *slider;
 static lv_obj_t *percent_label;
 static lv_obj_t *status_label;
 static lv_timer_t *update_timer;
+static lv_timer_t *save_timer;
+static int pending_percent;
 
 #ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
 static void load_preference(void)
@@ -229,6 +232,17 @@ static void update_brightness(lv_timer_t *timer)
     apply_slider_value();
 }
 
+static void save_timer_expired(lv_timer_t *timer)
+{
+    save_timer = lv_timer_create(save_timer_expired, BRIGHTNESS_SAVE_DELAY_MS, NULL);
+    if (!save_timer) {
+        ESP_LOGE(TAG, "Could not allocate brightness save timer");
+        return;
+    }
+    lv_timer_pause(timer);
+    save_preference(pending_percent);
+}
+
 static void slider_released(lv_event_t *event)
 {
     (void)event;
@@ -238,7 +252,9 @@ static void slider_released(lv_event_t *event)
     /* A short tap can finish before the 50 ms update timer runs. */
     apply_slider_value();
     if (backlight_error == ESP_OK) {
-        save_preference(applied_percent);
+        pending_percent = applied_percent;  // Remember the value at release
+        lv_timer_reset(save_timer);         // Start counting 10 seconds from now
+        lv_timer_resume(save_timer);        // Let the timer run
     }
 }
 #endif
