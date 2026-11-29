@@ -21,5 +21,5 @@ void app_main(void)
     start_gui();
     */    
    display_touch_init();
-   rotary_switches_start_test();
+   /* rotary_switches_start_test(); // Bronco test screen only*/
 }
