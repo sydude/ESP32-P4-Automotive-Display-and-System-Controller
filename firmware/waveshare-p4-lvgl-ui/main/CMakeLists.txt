@@ -13,6 +13,7 @@ idf_component_register(
         esp_driver_spi
         esp_hw_support
         esp_timer
+        nvs_flash
         esp_mm
         lvgl__lvgl
         espressif__esp_lvgl_port

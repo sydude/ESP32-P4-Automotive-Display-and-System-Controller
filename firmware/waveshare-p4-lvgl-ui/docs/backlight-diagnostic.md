@@ -29,8 +29,7 @@ task runs once per boot, independently of touch events and LVGL timers:
 
 That pair repeats **three times** (about 18 seconds plus transaction/scheduling
 time), followed by `AB 40` and `AA 01` to restore 75%. Holds start after each
-successful pair of writes. The normal initial 75% command is skipped in this
-mode. A failed cycle command aborts the remaining cycles and makes just one
+successful pair of writes. Diagnostic mode skips the normal 0% startup hold. A failed cycle command aborts the remaining cycles and makes just one
 75% recovery attempt. A failed probe/device registration or task allocation
 starts no test. There are no automatic retries or off/zero commands.
 
@@ -68,7 +67,7 @@ for the protocol and model distinction.
 
 ## Disable
 
-Uncheck the menuconfig option, save, rebuild and flash. The normal 75% startup
+Uncheck the menuconfig option, save, rebuild and flash. The normal saved-brightness restore
 and slider writer return. Rebooting a diagnostic build runs the three cycles
 again; it does not disable diagnostic mode. The switch is not saved as a
 runtime brightness preference.
