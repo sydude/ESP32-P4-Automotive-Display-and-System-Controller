@@ -134,7 +134,7 @@ static void flush_landscape(lv_display_t *display, const lv_area_t *area, uint8_
     lv_display_flush_ready(display);
 }
 
-// Temporary release diagnostics: no extra I2C traffic or input filtering.
+// Temporary raw-touch release diagnostics; no extra I2C traffic.
 // Buffer fresh pressed reports; print only around release, at most 120 lines/boot.
 #define TOUCH_DIAG_HISTORY 4
 #define TOUCH_DIAG_LINES 120
@@ -244,8 +244,9 @@ static void read_touch(lv_indev_t *indev, lv_indev_data_t *data)
         }
     }
     // A not-ready status is not a release; retain state until a fresh report.
-    data->point = last_point;
-    data->state = pressed ? LV_INDEV_STATE_PRESSED : LV_INDEV_STATE_RELEASED;
+    const bool all_fingers_released = diag.status_err == ESP_OK && (status & 0x80) &&
+                                      (status & 0x0f) == 0 && diag.clear_err == ESP_OK;
+    brightness_control_report_touch(data, last_point, pressed, all_fingers_released);
     diag.output = last_point;
     diag.pressed = pressed;
     touch_diag_record(&diag, was_pressed);

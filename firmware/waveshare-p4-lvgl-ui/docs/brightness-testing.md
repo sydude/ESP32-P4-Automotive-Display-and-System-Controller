@@ -33,6 +33,7 @@ writes the inverted brightness to `0xAB`, then applies it with a separate
 
 | Requested | Level write | Apply write |
 | --- | --- | --- |
+| 0% (Off) | `AB FF` | `AA 01` |
 | 10% | `AB E6` | `AA 01` |
 | 50% | `AB 80` | `AA 01` |
 | 75% | `AB 40` | `AA 01` |
@@ -50,11 +51,16 @@ both writes succeed.
 
 ## Runtime behavior
 
-XML owns the card, 10–100 slider, percent binding, stable widget names, and
+XML owns the card, slider, percent binding, stable widget names, and
 `subject_brightness` (default 75). Firmware code in `main/brightness_control.c`
 attaches to the Bronco or Raptor screen under the LVGL lock. No hardware callbacks
 live in generated code, so future generation preserves the integration.
 Both startup paths apply the stored brightness before attaching the slider.
+On hardware the driver extends the slider to 0% for Off. Positive values below
+10% snap to 10%. Releasing at 0% blanks the backlight and cancels the pending
+save. The next touch anywhere restores the previously saved level (75% by
+default). The touch driver consumes this gesture through the first confirmed
+zero-contact report. A second tap operates the controls, including at 10%.
 
 A 50 ms LVGL timer coalesces rapid slider changes, skips repeated values, clamps
 again in firmware, and performs two synchronous writes with a 20 ms timeout per write.
@@ -68,8 +74,10 @@ means the controller acknowledged the transaction; it is not optical feedback
 or register readback. On update failure, the slider is disabled, the last
 successfully sent percent is restored, an error appears, and retries stop.
 If initialization fails, the label says `Unavailable`; display/touch continue.
-Reboot retries initialization. On release, the firmware applies any final change
-and commits the percentage to the `brightness` key in the `display` NVS namespace.
+Reboot retries initialization. On release at 10–100%, the firmware applies the
+final change and starts a ten-second timer. A new press pauses it and the next
+release restarts it. When it expires, a changed value is committed to the
+`brightness` key in the `display` NVS namespace.
 A missing or out-of-range value gives a 75% reveal. A storage error is logged
 and the slider continues to control the panel. An interrupted drag leaves the
 previously saved setting available on the next boot.
@@ -185,9 +193,12 @@ idf.py -p YOUR_PORT flash monitor
 3. Drag rapidly back and forth for 30 seconds, release at each end, and verify
    the final brightness settles correctly, touch stays responsive, and no I2C
    errors, freezes, flicker, or resets occur. Tap several track positions too.
-4. Release the slider at **35%** and power-cycle. The reveal and slider should
-   both return to **35%**. Power-cycle again to verify the startup 0% was never saved.
-5. If brightness is unavailable or a write fails, capture the log and confirm
+4. Release at **35%** and wait ten seconds. Then release at **0%** and check
+   that the backlight goes dark. Touch and hold over a button, slide your finger
+   and lift. The display should wake at **35%** and the button should activate
+   only on a separate tap. Repeat with a saved **10%**.
+5. Power-cycle with the display off. Confirm the saved level appears at reveal.
+6. If brightness is unavailable or a write fails, capture the log and confirm
    the UI remains alive. Do not unplug or alter the powered display to force a
    failure; desktop tests cover those paths without risking the hardware.
 

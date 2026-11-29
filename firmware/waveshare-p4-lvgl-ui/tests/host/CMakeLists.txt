@@ -13,7 +13,7 @@ target_compile_definitions(brightness_test PRIVATE LV_LVGL_H_INCLUDE_SIMPLE=1)
 target_link_libraries(brightness_test PRIVATE lvgl)
 enable_testing()
 foreach(mode success success_bronco probe_failure init_write_failure update_failure saved_bronco saved_min saved_max
-             invalid_low invalid_high nvs_unavailable commit_failure)
+             invalid_low invalid_high nvs_unavailable commit_failure off_bronco off_min off_default)
     add_test(NAME ${mode} COMMAND brightness_test ${mode})
 endforeach()
 
