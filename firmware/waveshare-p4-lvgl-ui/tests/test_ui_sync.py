@@ -21,7 +21,7 @@ class UISyncTests(unittest.TestCase):
             real_source = APP / "lvgl-project" / "basicrace1920x480v1"
             for name in ("basicrace1920x480v1.c", "basicrace1920x480v1.h",
                          "basicrace1920x480v1_gen.c", "basicrace1920x480v1_gen.h",
-                         "screens/screen_main/screen_main_gen.c", "images/race_background_1_data.c"):
+                         "screens/screen_main/screen_main_gen.c", "images/screen_1_bg_data.c"):
                 target = source / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 # The asset bytes aren't relevant to the synchronization contract.
@@ -70,7 +70,8 @@ class UISyncTests(unittest.TestCase):
             self.assertEqual(run("--check").returncode, 0)
             snapshot = {p.relative_to(dest): p.read_bytes() for p in dest.rglob("*") if p.is_file()}
             for file, pattern, replacement in (
-                (gen, "LV_SUBJECT_TYPE_INT", "LV_SUBJECT_TYPE_STRING"),
+                (gen, r"subject_brightness = lv_subject_create\(LV_SUBJECT_TYPE_INT\)",
+                 "subject_brightness = lv_subject_create(LV_SUBJECT_TYPE_STRING)"),
                 (gen, "subject_brightness, 75", "subject_brightness, 0"),
                 (header, declaration, "lv_subject_t subject_brightness"),
                 (screen, slider_binding, r"\1&subject_brightness"),
