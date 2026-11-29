@@ -2,6 +2,7 @@
 	<targets>
 		<target name="target1">
 			<display width="1920" height="480" />
+			<memory name="app_flash" size="14MB" />
 		</target>
 	</targets>
 </project>

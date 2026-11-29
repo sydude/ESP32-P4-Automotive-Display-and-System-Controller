@@ -19,7 +19,7 @@
 		<int name="haltech_rotary_3_angle" value="0" />
 	</subjects>
 
-	<images>
+	<images if_target="target1" memory="app_flash">
 		<!-- Add <file> or <data> tags here -->
 		<data
 			name="screen_1_bg"
@@ -133,7 +133,7 @@
 		/>
 	</images>
 
-	<fonts>
+	<fonts if_target="target1" memory="app_flash">
 		<!-- Add <bin> , <tiny_ttf>, <freetype> tags here -->
 		<!-- FontAwesome glyphs for the LV_SYMBOLs used by lv_keyboard (left,
 		     right, OK, close, backspace, new-line, keyboard) plus up/down.
@@ -178,7 +178,7 @@
 			range="0x20-0x7E"
 			symbols="°—•±×µΩ"
 			as_file="false"
-			lv_fallback="font_body_symbols_data"
+			lv_fallback="font_body_symbols_target1_data"
 		/>
 		<bin
 			name="font_dash_category_18"

@@ -43,27 +43,27 @@ lv_obj_t * screen_bronco_create(void)
         lv_obj_set_name_static(lv_obj_0, "screen_bronco_#");
         lv_obj_set_scrollable(lv_obj_0, false);
 
-        lv_obj_t * screen_1_bg_widget_1 = lv_image_create(lv_obj_0);
-        lv_obj_set_name(screen_1_bg_widget_1, "screen_1_bg_widget_1");
-        lv_image_set_src(screen_1_bg_widget_1, screen_1_bg);
-        lv_obj_set_align(screen_1_bg_widget_1, LV_ALIGN_TOP_MID);
-        lv_obj_set_x(screen_1_bg_widget_1, 0);
-        lv_obj_set_y(screen_1_bg_widget_1, 0);
-        lv_obj_set_clickable(screen_1_bg_widget_1, false);
+        lv_obj_t * screen_1_bg_widget = lv_image_create(lv_obj_0);
+        lv_obj_set_name(screen_1_bg_widget, "screen_1_bg_widget");
+        lv_image_set_src(screen_1_bg_widget, screen_1_bg);
+        lv_obj_set_align(screen_1_bg_widget, LV_ALIGN_TOP_MID);
+        lv_obj_set_x(screen_1_bg_widget, 0);
+        lv_obj_set_y(screen_1_bg_widget, 0);
+        lv_obj_set_clickable(screen_1_bg_widget, false);
 
-        lv_obj_t * background_graphics_2 = lv_obj_create(lv_obj_0);
-        lv_obj_set_name(background_graphics_2, "background_graphics_2");
-        lv_obj_set_width(background_graphics_2, lv_pct(100));
-        lv_obj_set_height(background_graphics_2, lv_pct(100));
-        lv_obj_set_style_bg_opa(background_graphics_2, (255 * 0 / 100), 0);
-        lv_obj_set_style_border_width(background_graphics_2, 0, 0);
-        lv_obj_set_style_pad_all(background_graphics_2, 0, 0);
-        lv_obj_set_scrollable(background_graphics_2, false);
-        lv_obj_set_clickable(background_graphics_2, false);
-        lv_obj_t * dashboard_notch_overlay_2 = lv_image_create(background_graphics_2);
-        lv_obj_set_name(dashboard_notch_overlay_2, "dashboard_notch_overlay_2");
-        lv_image_set_src(dashboard_notch_overlay_2, notch);
-        lv_obj_set_align(dashboard_notch_overlay_2, LV_ALIGN_TOP_MID);
+        lv_obj_t * background_graphics = lv_obj_create(lv_obj_0);
+        lv_obj_set_name(background_graphics, "background_graphics");
+        lv_obj_set_width(background_graphics, lv_pct(100));
+        lv_obj_set_height(background_graphics, lv_pct(100));
+        lv_obj_set_style_bg_opa(background_graphics, (255 * 0 / 100), 0);
+        lv_obj_set_style_border_width(background_graphics, 0, 0);
+        lv_obj_set_style_pad_all(background_graphics, 0, 0);
+        lv_obj_set_scrollable(background_graphics, false);
+        lv_obj_set_clickable(background_graphics, false);
+        lv_obj_t * dashboard_notch_overlay = lv_image_create(background_graphics);
+        lv_obj_set_name(dashboard_notch_overlay, "dashboard_notch_overlay");
+        lv_image_set_src(dashboard_notch_overlay, notch);
+        lv_obj_set_align(dashboard_notch_overlay, LV_ALIGN_TOP_MID);
 
         lv_obj_t * haltech_rotary_switches = lv_obj_create(lv_obj_0);
         lv_obj_set_name(haltech_rotary_switches, "haltech_rotary_switches");

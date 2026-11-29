@@ -97,7 +97,7 @@ extern lv_style_t light_button_rear_on;
  * Fonts
  *----------------*/
 
-/* Targets: any */
+/* Targets: target1 */
 extern lv_font_t * font_default;
 extern lv_font_t * font_bold_20;
 extern lv_font_t * font_bold_36;
@@ -112,7 +112,7 @@ extern lv_font_t * font_dash_item_14;
  * Images
  *----------------*/
 
-/* Targets: any */
+/* Targets: target1 */
 extern const void * screen_1_bg;
 extern const void * notch;
 extern const void * startup_svt_logo;
