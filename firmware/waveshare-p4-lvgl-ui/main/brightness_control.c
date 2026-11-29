@@ -41,10 +41,11 @@ static lv_timer_t *update_timer;
 #ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
 static lv_timer_t *save_timer;
 static int pending_percent;
+static enum { TOUCH_NORMAL, TOUCH_WAKE_ONLY, TOUCH_WAIT_FOR_LIFT } touch_mode;
+static bool contact_down; /* Cleared only by a confirmed no-fingers report. */
 
 static void load_preference(void)
 {
-    saved_percent = -1;
     nvs_handle_t handle;
     esp_err_t err = nvs_flash_init();
     if (err == ESP_OK) {
@@ -59,16 +60,19 @@ static void load_preference(void)
         if (percent >= BRIGHTNESS_MIN && percent <= BRIGHTNESS_MAX) {
             saved_percent = percent;
         } else {
+            saved_percent = -1;
             ESP_LOGW(TAG, "Ignoring invalid stored brightness %u%%", (unsigned)percent);
         }
-    } else if (err != ESP_ERR_NVS_NOT_FOUND) {
+    } else if (err == ESP_ERR_NVS_NOT_FOUND) {
+        saved_percent = -1;
+    } else {
         ESP_LOGW(TAG, "Cannot load brightness: %s", esp_err_to_name(err));
     }
 }
 
 static void save_preference(int percent)
 {
-    if (percent == saved_percent) {
+    if (percent < BRIGHTNESS_MIN || percent > BRIGHTNESS_MAX || percent == saved_percent) {
         return;
     }
     nvs_handle_t handle;
@@ -83,8 +87,8 @@ static void save_preference(int percent)
     if (err == ESP_OK) {
         saved_percent = percent;
     } else {
-        saved_percent = -1;
         ESP_LOGW(TAG, "Cannot save brightness %d%%: %s", percent, esp_err_to_name(err));
+        load_preference(); /* A failed commit can leave the previous value in flash. */
     }
 }
 #endif
@@ -125,10 +129,15 @@ esp_err_t brightness_control_set(int percent)
     return write_percent(percent);
 }
 
+static int restore_percent(void)
+{
+    return saved_percent >= BRIGHTNESS_MIN ? saved_percent : BRIGHTNESS_DEFAULT;
+}
+
 void brightness_control_restore(void)
 {
     if (backlight_error == ESP_OK) {
-        backlight_error = brightness_control_set(saved_percent >= 0 ? saved_percent : BRIGHTNESS_DEFAULT);
+        backlight_error = brightness_control_set(restore_percent());
     }
 }
 
@@ -176,6 +185,9 @@ void brightness_control_init(i2c_master_bus_handle_t bus)
         backlight_error = i2c_master_bus_add_device(bus, &config, &backlight);
     }
 #ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
+    touch_mode = TOUCH_NORMAL;
+    contact_down = false;
+    saved_percent = -1;
     if (backlight_error == ESP_OK) {
         /* Keep the panel dark until the first screen is ready. */
         backlight_error = write_percent(0);
@@ -206,14 +218,17 @@ static void show_failure(void)
 }
 
 #ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
-static void apply_slider_value(void)
+static void apply_slider_value(bool allow_off)
 {
     /* This timer and read_touch run in the same LVGL task. No competing worker
      * can interrupt GT9271's status/point/clear transaction sequence.
      * The synchronous I2C master API also serializes bus transactions.
      */
     int requested = lv_subject_get_int(brightness_subject());
-    if (requested < BRIGHTNESS_MIN || requested > BRIGHTNESS_MAX) {
+    if (requested == 0) {
+        /* The user can still drag back from the endpoint before lifting. */
+        if (!allow_off) return;
+    } else if (requested < BRIGHTNESS_MIN || requested > BRIGHTNESS_MAX) {
         requested = requested < BRIGHTNESS_MIN ? BRIGHTNESS_MIN : BRIGHTNESS_MAX;
         lv_subject_set_int(brightness_subject(), requested);
     }
@@ -230,7 +245,9 @@ static void apply_slider_value(void)
 static void update_brightness(lv_timer_t *timer)
 {
     (void)timer;
-    apply_slider_value();
+    if (touch_mode == TOUCH_NORMAL) {
+        apply_slider_value(false);
+    }
 }
 
 static void save_timer_expired(lv_timer_t *timer)
@@ -247,19 +264,55 @@ static void slider_pressed(lv_event_t *event)
 
 static void slider_released(lv_event_t *event)
 {
-    (void)event;
-    if (backlight_error != ESP_OK) {
+    if (backlight_error != ESP_OK || touch_mode != TOUCH_NORMAL) {
+        return;
+    }
+    /* Select Off only on finger-up, including when a touch read fails mid-drag. */
+    if (lv_subject_get_int(brightness_subject()) == 0 &&
+        (contact_down || lv_event_get_code(event) == LV_EVENT_PRESS_LOST)) {
+        lv_subject_set_int(brightness_subject(), applied_percent);
         return;
     }
     /* A short tap can finish before the 50 ms update timer runs. */
-    apply_slider_value();
-    if (backlight_error == ESP_OK) {
-        pending_percent = applied_percent;  // Remember the value at release
-        lv_timer_reset(save_timer);         // Start counting 10 seconds from now
-        lv_timer_resume(save_timer);        // Let the timer run
+    apply_slider_value(true);
+    if (backlight_error != ESP_OK) return;
+    if (applied_percent == 0) {
+        lv_timer_pause(save_timer);
+        touch_mode = TOUCH_WAKE_ONLY;
+        return;
     }
+    pending_percent = applied_percent;
+    lv_timer_reset(save_timer);
+    lv_timer_resume(save_timer);
 }
 #endif
+
+void brightness_control_report_touch(lv_indev_data_t *data, lv_point_t point, bool pressed, bool all_fingers_released)
+{
+#ifndef CONFIG_BACKLIGHT_DIAGNOSTIC
+    if (all_fingers_released) {
+        contact_down = false;
+        if (touch_mode == TOUCH_WAIT_FOR_LIFT) {
+            touch_mode = TOUCH_NORMAL;
+        }
+    }
+    const bool new_press = pressed && !contact_down;
+    if (pressed) contact_down = true;
+    if (touch_mode != TOUCH_NORMAL) {
+        if (touch_mode == TOUCH_WAKE_ONLY && new_press && write_percent(restore_percent()) == ESP_OK) {
+            lv_subject_set_int(brightness_subject(), applied_percent);
+            touch_mode = TOUCH_WAIT_FOR_LIFT;
+        }
+        pressed = false;
+    }
+#else
+    (void)all_fingers_released;
+#endif
+    data->state = pressed ? LV_INDEV_STATE_PRESSED : LV_INDEV_STATE_RELEASED;
+    /* On release LVGL prefills the last delivered point. Keep the wake touch's
+     * coordinates out of its hover and hit-test logic as well. */
+    if (pressed) data->point = point;
+}
 
 static void screen_deleted(lv_event_t *event)
 {
@@ -305,6 +358,9 @@ void brightness_control_attach(lv_obj_t *screen)
         }
     }
 #else
+    /* Off is a hardware action available on both dashboard sliders. */
+    lv_slider_set_min_value(slider, 0);
+    lv_label_set_text(status_label, "0% Off | 10-100% brightness");
     lv_subject_set_int(brightness_subject(), applied_percent);
     update_timer = lv_timer_create(update_brightness, BRIGHTNESS_UPDATE_MS, NULL);
     if (!update_timer) {
@@ -315,6 +371,8 @@ void brightness_control_attach(lv_obj_t *screen)
     }
     save_timer = lv_timer_create(save_timer_expired, BRIGHTNESS_SAVE_DELAY_MS, NULL);
     if (!save_timer) {
+        lv_obj_add_state(slider, LV_STATE_DISABLED);
+        lv_label_set_text(status_label, "Brightness updates unavailable | Reboot to retry");
         ESP_LOGE(TAG, "Could not allocate brightness save timer");
         return;
     }
