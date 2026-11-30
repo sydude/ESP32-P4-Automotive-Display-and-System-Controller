@@ -9,7 +9,7 @@
 		(rev "Raptor REV1")
 	)
 	(lib_symbols
-		(symbol "Connector:Bus_PCI_Express_Mini"
+		(symbol "P4-Power-and-Functions-Aux-Board:SIM7600NA-H-PCIE"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Value" "Bus_PCI_Express_Mini"
+			(property "Value" "SIM7600NA-H-PCIE"
 				(at 22.86 31.75 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Mini-PCI Express bus connector"
+			(property "Description" "SIMCom SIM7600NA-H-PCIE Mini PCIe connector pinout (digital PCM version)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,7 +90,7 @@
 					)
 				)
 			)
-			(symbol "Bus_PCI_Express_Mini_0_1"
+			(symbol "SIM7600NA-H-PCIE_0_1"
 				(rectangle
 					(start -15.24 30.48)
 					(end 15.24 -27.94)
@@ -103,7 +103,7 @@
 					)
 				)
 			)
-			(symbol "Bus_PCI_Express_Mini_1_1"
+			(symbol "SIM7600NA-H-PCIE_1_1"
 				(pin open_collector line
 					(at -17.78 -17.78 0)
 					(length 2.54)
@@ -125,7 +125,7 @@
 				(pin power_in line
 					(at -10.16 33.02 270)
 					(length 2.54)
-					(name "+3V3AUX"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -140,10 +140,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin no_connect line
 					(at 17.78 10.16 180)
 					(length 2.54)
-					(name "COEX1"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -176,10 +176,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin no_connect line
 					(at 17.78 7.62 180)
 					(length 2.54)
-					(name "COEX2"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -194,10 +194,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin no_connect line
 					(at 5.08 33.02 270)
 					(length 2.54)
-					(name "+1V5"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -212,10 +212,10 @@
 						)
 					)
 				)
-				(pin open_collector line
+				(pin no_connect line
 					(at -17.78 -20.32 0)
 					(length 2.54)
-					(name "~{CLKREQ}"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -233,7 +233,7 @@
 				(pin power_out line
 					(at 17.78 -12.7 180)
 					(length 2.54)
-					(name "UIM_PWR"
+					(name "USIM_VDD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -270,7 +270,7 @@
 				(pin bidirectional line
 					(at 17.78 -15.24 180)
 					(length 2.54)
-					(name "UIM_DATA"
+					(name "USIM_DATA"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -288,7 +288,7 @@
 				(pin input line
 					(at -17.78 -5.08 0)
 					(length 2.54)
-					(name "REFCLK-"
+					(name "UART_CTS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -306,7 +306,7 @@
 				(pin output line
 					(at 17.78 -17.78 180)
 					(length 2.54)
-					(name "UIM_CLK"
+					(name "USIM_CLK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -321,10 +321,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at -17.78 -2.54 0)
 					(length 2.54)
-					(name "REFCLK+"
+					(name "UART_RTS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -342,7 +342,7 @@
 				(pin output line
 					(at 17.78 -20.32 180)
 					(length 2.54)
-					(name "~{UIM_RESET}"
+					(name "USIM_RST"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -376,10 +376,10 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin input line
 					(at 17.78 -10.16 180)
 					(length 2.54)
-					(name "UIM_VPP"
+					(name "USIM_DET"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -394,10 +394,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 17.78 -25.4 180)
 					(length 2.54)
-					(name "UIM_C8"
+					(name "UART_RXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -431,10 +431,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 17.78 -22.86 180)
 					(length 2.54)
-					(name "UIM_C4"
+					(name "UART_TXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -504,10 +504,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin no_connect line
 					(at -17.78 2.54 0)
 					(length 2.54)
-					(name "PERn0"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -525,7 +525,7 @@
 				(pin power_in line
 					(at -7.62 33.02 270)
 					(length 2.54)
-					(name "+3V3AUX"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -540,10 +540,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin no_connect line
 					(at -17.78 5.08 0)
 					(length 2.54)
-					(name "PERp0"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -596,10 +596,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin no_connect line
 					(at 7.62 33.02 270)
 					(length 2.54)
-					(name "+1V5"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -633,10 +633,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at -17.78 -12.7 0)
 					(length 2.54)
-					(name "SMB_CLK"
+					(name "SCL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -651,10 +651,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin no_connect line
 					(at -17.78 7.62 0)
 					(length 2.54)
-					(name "PETn0"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -672,7 +672,7 @@
 				(pin bidirectional line
 					(at -17.78 -10.16 0)
 					(length 2.54)
-					(name "SMB_DATA"
+					(name "SDA"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -687,10 +687,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin no_connect line
 					(at -17.78 10.16 0)
 					(length 2.54)
-					(name "PETp0"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -746,7 +746,7 @@
 				(pin bidirectional line
 					(at -17.78 15.24 0)
 					(length 2.54)
-					(name "USB_D-"
+					(name "USB_DN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -783,7 +783,7 @@
 				(pin bidirectional line
 					(at -17.78 17.78 0)
 					(length 2.54)
-					(name "USB_D+"
+					(name "USB_DP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -801,7 +801,7 @@
 				(pin power_in line
 					(at -5.08 33.02 270)
 					(length 2.54)
-					(name "+3V3AUX"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -838,7 +838,7 @@
 				(pin power_in line
 					(at -2.54 33.02 270)
 					(length 2.54)
-					(name "+3V3AUX"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -890,10 +890,10 @@
 						)
 					)
 				)
-				(pin open_collector line
+				(pin output line
 					(at 17.78 17.78 180)
 					(length 2.54)
-					(name "~{LED_WLAN}"
+					(name "UART_RI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -908,10 +908,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 17.78 2.54 180)
 					(length 2.54)
-					(name "Reserved"
+					(name "PCM_CLK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -926,10 +926,10 @@
 						)
 					)
 				)
-				(pin open_collector line
+				(pin input line
 					(at 17.78 20.32 180)
 					(length 2.54)
-					(name "~{LED_WPAN}"
+					(name "UART_DTR"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -944,10 +944,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 17.78 0 180)
 					(length 2.54)
-					(name "Reserved"
+					(name "PCM_OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -962,10 +962,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin no_connect line
 					(at 10.16 33.02 270)
 					(length 2.54)
-					(name "+1V5"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -980,10 +980,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 17.78 -2.54 180)
 					(length 2.54)
-					(name "Reserved"
+					(name "PCM_IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1017,10 +1017,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 17.78 -5.08 180)
 					(length 2.54)
-					(name "Reserved"
+					(name "PCM_SYNC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1038,7 +1038,7 @@
 				(pin power_in line
 					(at 0 33.02 270)
 					(length 2.54)
-					(name "+3V3AUX"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6096,7 +6096,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Bus_PCI_Express_Mini")
+		(lib_id "P4-Power-and-Functions-Aux-Board:SIM7600NA-H-PCIE")
 		(at 491.49 168.91 0)
 		(unit 1)
 		(body_style 1)
@@ -6118,7 +6118,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Bus_PCI_Express_Mini"
+		(property "Value" "SIM7600NA-H-PCIE"
 			(at 496.1733 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
