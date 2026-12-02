@@ -2160,29 +2160,6 @@
 			)
 		)
 	)
-	(global_label "BUCK6_FB"
-		(shape bidirectional)
-		(at 213.36 68.58 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left)
-		)
-		(uuid "418d7ac3-fd0b-585b-bc98-af190bfc52b0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.1199 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "GND"
 		(shape bidirectional)
 		(at 52.07 95.25 180)
@@ -2564,29 +2541,6 @@
 		(uuid "76751bdd-2e75-5967-a4aa-e00bff007be0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 42.0958 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LTE_3V3"
-		(shape bidirectional)
-		(at 205.74 68.58 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify right)
-		)
-		(uuid "7a47e9c6-f3e3-588b-a8b4-d2935574370b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.4373 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5439,116 +5393,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 209.55 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a5402a1a-4e9c-54ff-aac9-d0a58d6c3d22")
-		(property "Reference" "R601"
-			(at 209.55 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "57.6k 0.1%"
-			(at 209.55 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 209.55 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 209.55 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Panasonic"
-			(at 209.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "ERA-3AEB5762V"
-			(at 209.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC" "C4025834"
-			(at 209.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7f83987-1b68-4548-8521-902b6e7444e6")
-		)
-		(pin "2"
-			(uuid "4021f457-e986-448c-a3f3-26768457abfd")
-		)
-		(instances
-			(project "P4-Power-and-Functions-Aux-Board"
-				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01/0ca8fe71-9655-5cbe-9d52-b95e8fe314e9"
-					(reference "R601")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 209.55 107.95 90)
 		(unit 1)
 		(body_style 1)
@@ -6946,5 +6790,10 @@
 				)
 			)
 		)
+	)
+	(text "R601 parked on M.2 sheet. Feedback loop open."
+		(at 186 69 0)
+		(effects (font (size 1.1 1.1)) (justify left))
+		(uuid "1c9d72be-f85e-4391-a79f-5c765c7e2048")
 	)
 )

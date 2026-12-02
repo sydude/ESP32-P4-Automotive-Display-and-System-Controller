@@ -8262,7 +8262,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "af86d82e-846e-5cb2-a928-a1e191f0d802")
-		(property "Sheetname" "SIM7600G-H-M2 and SIM"
+		(property "Sheetname" "USB harness and nano-SIM"
 			(at 77 209 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8343,4 +8343,49 @@
 		)
 	)
 	(embedded_fonts no)
+	(sheet
+		(at 77 255)
+		(size 90 17)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "afac37a0-45d6-4d86-a65e-55419e20f8aa")
+		(property "Sheetname" "Parked M.2 modem"
+			(at 77 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "aux_m2_parked.kicad_sch"
+			(at 77 273 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "P4-Power-and-Functions-Aux-Board"
+				(path "/95ed5eda-07d0-4bd1-9d8d-498592ee8d01"
+					(page "6")
+				)
+			)
+		)
+	)
 )
