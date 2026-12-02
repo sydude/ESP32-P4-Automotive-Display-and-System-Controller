@@ -5,7 +5,7 @@
 	(uuid "92b6f8da-6747-53b1-8353-a341a2069df3")
 	(paper "A2")
 	(title_block
-		(title "SIM7600G-H-M2 and SIM")
+		(title "Mini-PCIe modem and nano-SIM")
 		(rev "Raptor REV1")
 	)
 	(lib_symbols
@@ -3706,7 +3706,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Card power command  |  GPIO33 high enables card. Both transistor stages default off."
+	(text "Card power follows the ignition-enabled LTE_3V3 rail. J1 pin 20 (W_DISABLE) is open."
 		(exclude_from_sim no)
 		(at 20 191 0)
 		(effects
@@ -3739,7 +3739,7 @@
 		)
 		(uuid "db8181e6-eef5-565b-b2a7-25e6f07b8425")
 	)
-	(text "Firmware holds RUN low until VBAT is stable for at least 100 ms. Observe 30 s off-to-on interval."
+	(text "J1 pin 1 (WWAN_WAKE) is pulled up through R710 and is accessible at TP701."
 		(exclude_from_sim no)
 		(at 21 277 0)
 		(effects
