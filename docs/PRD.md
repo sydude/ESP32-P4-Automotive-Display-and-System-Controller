@@ -1,5 +1,7 @@
 # ESP32-P4 Displayman Development Daughterboard — PRD & Schematic
 
+This PRD covers the earlier Displayman development daughterboard. The [Raptor REV1 AUX board guide](../hardware/P4-Power-and-Functions-Aux-Board/kicad/Raptor-REV1.md) describes the current Waveshare 8.8-inch hardware.
+
 ## Phase 1 — Engineering Product Requirements & Design Specification
 
 | Document status | Version / date | Phase |

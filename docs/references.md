@@ -1,5 +1,7 @@
 # References
 
+For the active Raptor REV1 hardware, see the [board guide](../hardware/P4-Power-and-Functions-Aux-Board/kicad/Raptor-REV1.md), [modem variants](modem-variants.md) and [AUX mechanical sources](../hardware/P4-Power-and-Functions-Aux-Board/Mechanical/). The source register below documents the Displayman daughterboard.
+
 This index records source documents and manufacturer links used by the project. Manufacturer and third-party PDFs are not stored in this repository unless deliberately approved.
 
 ## User-supplied project sources
