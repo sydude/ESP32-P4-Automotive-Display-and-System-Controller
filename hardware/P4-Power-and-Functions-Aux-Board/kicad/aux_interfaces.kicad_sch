@@ -3320,7 +3320,7 @@
 		)
 		(uuid "3c110e1e-14d3-5a73-86b5-cd84c456056a")
 	)
-	(text "J410 pins 1 through 7 to U10 pins 39, 38, 36, 35, 34, 32, 31."
+	(text "J410 pins 1–7 to U10 pins 39, 38, 28, 36, 35, 32, open."
 		(exclude_from_sim no)
 		(at 181 350 0)
 		(effects
@@ -3331,7 +3331,7 @@
 		)
 		(uuid "52a428f3-f3a6-51cd-93f4-f661fbff668e")
 	)
-	(text "Classical CAN  |  place a termination shunt only at a physical bus end."
+	(text "Classical CAN  |  bridge the solder jumper only at a physical bus end."
 		(exclude_from_sim no)
 		(at 21 17 0)
 		(effects
@@ -3342,7 +3342,7 @@
 		)
 		(uuid "a57c74ff-7ff1-58de-b8a5-fceb7030a174")
 	)
-	(text "J410 pins 8 through 13 to U10 pins 28, 29, 27, 26, 25, 24."
+	(text "J410 pins 8–13 to U10 pins 26, 29, 31, 34, 24, 27."
 		(exclude_from_sim no)
 		(at 181 360 0)
 		(effects
