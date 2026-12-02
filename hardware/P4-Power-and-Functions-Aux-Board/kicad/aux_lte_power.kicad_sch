@@ -1792,7 +1792,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 401.32 96.52 180)
 		(fields_autoplaced yes)
@@ -1861,7 +1861,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 339.09 48.26 180)
 		(fields_autoplaced yes)
@@ -2068,7 +2068,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 474.98 39.37 270)
 		(fields_autoplaced yes)
@@ -2574,7 +2574,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 205.74 68.58 180)
 		(fields_autoplaced yes)
@@ -2666,7 +2666,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 339.09 107.95 180)
 		(fields_autoplaced yes)
@@ -2735,7 +2735,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 339.09 87.63 180)
 		(fields_autoplaced yes)
@@ -2827,7 +2827,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 146.05 48.26 0)
 		(fields_autoplaced yes)
@@ -3103,7 +3103,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 205.74 107.95 180)
 		(fields_autoplaced yes)
@@ -3218,7 +3218,7 @@
 			)
 		)
 	)
-	(global_label "LTE_3V8"
+	(global_label "LTE_3V3"
 		(shape bidirectional)
 		(at 339.09 68.58 180)
 		(fields_autoplaced yes)
@@ -5458,7 +5458,7 @@
 				)
 			)
 		)
-		(property "Value" "69.8k 0.1%"
+		(property "Value" "57.6k 0.1%"
 			(at 209.55 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5510,7 +5510,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERA-3AEB6982V"
+		(property "MPN" "ERA-3AEB5762V"
 			(at 209.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5521,7 +5521,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3924043"
+		(property "LCSC" "C4025834"
 			(at 209.55 68.58 0)
 			(hide yes)
 			(show_name no)
