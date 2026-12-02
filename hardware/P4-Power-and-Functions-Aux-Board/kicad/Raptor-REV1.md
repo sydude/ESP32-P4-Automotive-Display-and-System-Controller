@@ -1,6 +1,6 @@
 # Raptor REV1 AUX board · Mini-PCIe
 
-Open [P4-Power-and-Functions-Aux-Board.kicad_pro](P4-Power-and-Functions-Aux-Board.kicad_pro) in KiCad 10. The design baseline is [the December 2 Mini-PCIe PCB](https://github.com/sydude/ESP32-P4-Automotive-Display-and-System-Controller/blob/9a11714525f4f96a434c472d706a0fac184ba851/hardware/P4-Power-and-Functions-Aux-Board/kicad/P4-Power-and-Functions-Aux-Board.kicad_pcb). J1 is the fitted TE 1775862-2 socket for the customer-supplied SIM7600NA-H-PCIE. J2 is a disabled M.2 schematic reference excluded from the board and BOM. Some sheet names and startup annotations still carry the earlier M.2 wording. The physical J1 pinout and the harness table below describe this build.
+Open [P4-Power-and-Functions-Aux-Board.kicad_pro](P4-Power-and-Functions-Aux-Board.kicad_pro) in KiCad 10. The design baseline is [the December 2 Mini-PCIe PCB](https://github.com/sydude/ESP32-P4-Automotive-Display-and-System-Controller/blob/9a11714525f4f96a434c472d706a0fac184ba851/hardware/P4-Power-and-Functions-Aux-Board/kicad/P4-Power-and-Functions-Aux-Board.kicad_pcb). J1 is the fitted TE 1775862-2 socket for the customer-supplied SIM7600NA-H-PCIE. J2 is a disabled M.2 schematic reference excluded from the board and BOM. The hierarchy entry retains its original sheet name. The modem sheet title, fitted J1 and the harness table below describe the Mini-PCIe build.
 
 ## Mounting and layout
 
@@ -10,7 +10,7 @@ The full-size Mini-PCIe card extends left from J1. H701 and H703 accept Würth 9
 
 ## Power
 
-J201 pin 1 accepts constant fused battery positive. Pin 2 is the battery return. Fuse the vehicle harness at its source. F201 is a second, on-board 5 A time-delay fuse. J601 pin 1 accepts a positive, ignition-switched 12 V signal and pin 2 its return. Select a feed that goes low at key-off. Both returns connect to board ground.
+J201 pin 1 accepts constant fused battery positive. Pin 2 is the battery return. Fuse the vehicle harness at its source. F201 holds F202, the on-board 5 A MINI blade fuse. J601 pin 1 accepts a positive, ignition-switched 12 V signal and pin 2 its return. Select a feed that goes low at key-off. Both returns connect to board ground.
 
 U201 retains the LM74800-Q1 input protection, two series MOSFETs, the bidirectional TVS and input filter. Its nominal falling and rising undervoltage thresholds are 7.49 V and 8.15 V, with overvoltage cutoff around 20.18 V. U201 and its dividers remain powered while parked. R605/R606 limit ignition LED current, D601 protects its reverse junction, and U602 enables both bucks using the protected battery rail. The P4 and modem can restart after cranking.
 
