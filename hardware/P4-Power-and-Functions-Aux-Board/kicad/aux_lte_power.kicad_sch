@@ -5,11 +5,14 @@
 	(uuid "5e14d794-185e-592f-bbb1-f15822411b03")
 	(paper "A4")
 	(title_block
-		(title "LTE supply")
-		(rev "Raptor REV1")
+		(title "WS-DSI-8.8 Power and Functions Aux Board")
+		(date "2026-12-04")
+		(rev "REV1.0")
+		(company "427x Autosport")
+		(comment 1 "Copyright 2026 Sy Aryeh. All Rights Reserved.")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector_Generic_MountingPin:Conn_01x02_MountingPin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -29,14 +32,15 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x02_MountingPin"
+				(at 1.27 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -61,7 +65,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -83,7 +87,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -94,7 +98,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_01x02_MountingPin_1_1"
 				(rectangle
 					(start -1.27 1.27)
 					(end 1.27 -3.81)
@@ -128,6 +132,26 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy -1.016 -4.572) (xy 1.016 -4.572)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -4.191 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
 				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
@@ -157,6 +181,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -227,7 +269,6 @@
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -988,50 +1029,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U601"
-				(at 0 24.638 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Value" "LM76003QRNPRQ1"
-				(at 0 22.606 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Footprint" "P4-Power-and-Functions-Aux-Board:Texas_RNP0030B_WQFN-30-1EP_4x6mm_P0.5mm_EP1.8x4.5mm_ThermalVias"
-				(at 0 19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Flm76003"
-				(at 0 -27.178 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "500 kHz 5 V/3 A Synchronous Buck Regulator"
-				(at -0.254 -23.876 0)
+			(property "Reference" "U"
+				(at 0 23.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1040,7 +1039,17 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Texas Instruments"
+			(property "Value" "LM76003RNPR"
+				(at 0 -23.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "Phase2:Texas_RNP0030B_WQFN-30-1EP_4x6mm_P0.5mm_EP1.8x4.5mm_ThermalVias"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1051,7 +1060,7 @@
 					)
 				)
 			)
-			(property "MPN" "LM76003QRNPRQ1"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm76003.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1062,7 +1071,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C2073028"
+			(property "Description" "500 kHz 5 V/3 A synchronous buck"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1764,9 +1773,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Keep a 47 nF input bypass capacitor directly beside the regulator's PVIN and PGND pins, \nwith both connections short and on the regulator layer. If changing the switching \nfrequency from 500 kHz, select the appropriate RT resistor and recheck inductor ripple \ncurrent and output voltage ripple."
+	(text "NOTES\n\n1. 	Keep a 47 nF input bypass capacitor directly beside the regulator's PVIN and PGND pins\n	with both connections short and on the regulator layer. If changing the switching \n	frequency from 500 kHz, select the appropriate RT resistor and recheck inductor ripple current\n	and output voltage ripple.\n\n2.	Ignition sense controls both regulator enables through optocoupler U602."
 		(exclude_from_sim no)
-		(at 31.496 146.05 0)
+		(at 23.495 153.035 0)
 		(effects
 			(font
 				(face "DIN Alternate")
@@ -1775,18 +1784,6 @@
 			(justify left bottom)
 		)
 		(uuid "731e025d-31fa-5eed-a4ad-b5b4711149f2")
-	)
-	(text "Ignition sense controls both regulator enables through optocoupler U602."
-		(exclude_from_sim no)
-		(at 31.496 152.654 0)
-		(effects
-			(font
-				(face "DIN Alternate")
-				(size 1.65 1.65)
-			)
-			(justify left bottom)
-		)
-		(uuid "94121e48-b0bc-577e-9260-40c0130ff28d")
 	)
 	(text "LTE supply  |  LM76003-Q1, 500 kHz"
 		(exclude_from_sim no)
@@ -2053,6 +2050,16 @@
 			(type default)
 		)
 		(uuid "8bab1c18-2a4e-461d-aa64-372ea9c88293")
+	)
+	(polyline
+		(pts
+			(xy 23.622 133.985) (xy 121.412 133.985)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a31c9ebb-1d8e-4ea7-862e-ba4442623f92")
 	)
 	(wire
 		(pts
@@ -3541,6 +3548,29 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 52.07 123.19 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left)
+		)
+		(uuid "bdb492b1-99c8-41d5-adc2-fa64c69e8602")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.7157 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "IGN_ENABLE"
 		(shape bidirectional)
 		(at 158.75 111.76 180)
@@ -4273,7 +4303,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
+		(lib_id "Connector_Generic_MountingPin:Conn_01x02_MountingPin")
 		(at 52.07 115.57 0)
 		(mirror y)
 		(unit 1)
@@ -4304,7 +4334,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_SL_171971-0002_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"
 			(at 52.07 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4325,8 +4355,8 @@
 				)
 			)
 		)
-		(property "Description" "Molex SL Connector"
-			(at 52.07 120.904 0)
+		(property "Description" "JST GH Connector"
+			(at 52.578 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4335,7 +4365,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Molex"
+		(property "Manufacturer" "JST"
 			(at 52.07 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4346,7 +4376,7 @@
 				)
 			)
 		)
-		(property "MPN" "171971-0002"
+		(property "MPN" "BM02B-GHS-TBT"
 			(at 52.07 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4354,6 +4384,17 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C161690"
+			(at 52.07 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
 				)
 			)
 		)
@@ -4362,6 +4403,9 @@
 		)
 		(pin "2"
 			(uuid "e34ffdf8-e6e3-4a75-9180-b46eff4fe513")
+		)
+		(pin "MP"
+			(uuid "83a176e5-5011-458c-87c2-4484c74211ee")
 		)
 		(instances
 			(project "P4-Power-and-Functions-Aux-Board"

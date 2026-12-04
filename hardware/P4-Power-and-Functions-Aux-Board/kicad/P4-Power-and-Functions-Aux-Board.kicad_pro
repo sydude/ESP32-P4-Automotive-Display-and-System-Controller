@@ -78,11 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "hole_clearance|78371400|102867800|2b09d8c9-c64c-57f0-ac4f-bbdf29e25008|364dfe2b-97c4-568a-ab08-ddf92269b2d6",
+          "hole_clearance|77890800|103116400|2b09d8c9-c64c-57f0-ac4f-bbdf29e25008|364dfe2b-97c4-568a-ab08-ddf92269b2d6",
           ""
         ],
         [
-          "hole_clearance|78371400|78667800|656a27af-bea7-4b27-bea5-d6551bc0b8a8|ec102ce4-f831-42c6-8af6-7abe5e3bd061",
+          "hole_clearance|77890800|78916400|656a27af-bea7-4b27-bea5-d6551bc0b8a8|ec102ce4-f831-42c6-8af6-7abe5e3bd061",
           ""
         ]
       ],
@@ -265,7 +265,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "REV1"
+      "sch_revision": "REV1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -827,6 +827,36 @@
           "label": "MF",
           "name": "MF",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CHECK_PRICES",
+          "name": "CHECK_PRICES",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SNAPEDA_LINK",
+          "name": "SNAPEDA_LINK",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PURCHASE-URL",
+          "name": "PURCHASE-URL",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -877,7 +907,7 @@
         "uuid": "95ed5eda-07d0-4bd1-9d8d-498592ee8d01"
       }
     ],
-    "used_designators": "#PWR1,C4-7,C10-12,C201-207,C301-313,C501-514,C601-607,C801-803,C901-908,D2-3,D201,D301-302,D601-602,D901,D1001-1004,F1,F201,FB901,FID1-3,H703-704,J1-3,J201,J501,J701-702,J801,J901,J1001-1004,J3\\-RS485,J6\\-12V\\-IN1,JP1,L201,L301,L501,L901,M1,PWR101,PWR201,PWR301,PWR501,PWR601,Q1,Q201-202,Q301-304,Q801,R8-17,R201-206,R301-309,R501-512,R601-611,R701-706,R710,R801-804,R901-910,R1001-1014,TP1,TP103,TP201-202,TP301-302,TP501-504,TP601-607,TP801-805,TP901-905,TP1001-1006,U1-6,U201,U301,U501-503,U601-608,U701,U801-803,U901-902",
+    "used_designators": "#PWR1,C4-7,C10-12,C201-207,C301-313,C501-514,C601-607,C801-803,C901-908,D2-3,D201,D301-302,D601-602,D901,D1001-1004,F1,F201,FB901,FID1-3,H1-6,H703-704,J1-3,J201,J501,J701-702,J801,J901,J1001-1004,J3\\-RS485,J6\\-12V\\-IN1,JP1,L201,L301,L501,L901,M1,PWR101,PWR201,PWR301,PWR501,PWR601,Q1,Q201-202,Q301-304,Q801,R8-17,R201-206,R301-309,R501-512,R601-611,R701-706,R710,R801-804,R901-910,R1001-1014,TP1,TP103,TP201-202,TP301-302,TP501-504,TP601-607,TP801-805,TP901-905,TP1001-1006,U1-6,U201,U301,U501-503,U601-608,U701,U801-803,U901-902",
     "variants": []
   },
   "sheets": [
