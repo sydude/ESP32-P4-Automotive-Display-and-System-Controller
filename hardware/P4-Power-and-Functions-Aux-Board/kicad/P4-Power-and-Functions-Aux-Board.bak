@@ -5623,9 +5623,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.2)
-					(bold yes)
-					(italic yes)
 				)
 			)
 		)
@@ -5664,14 +5661,140 @@
 		)
 		(symbol "AssemblyItem_0_1"
 			(rectangle
-				(start -12.192 4.2)
-				(end 12.192 -2)
+				(start -18 4.2)
+				(end 18 -2)
 				(stroke
 					(width 0.23)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "AssemblyItem_-_2.5x4mm_Modem_Retaining_Screw"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 3.302 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "M2.5 × 4 mm Modem Retaining Screw"
+			(at 0 -2.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ME031-25045X4"
+			(at -0.254 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Manufacturer" "Aspen Fasteners"
+			(at -0.254 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(symbol "AssemblyItem_-_2.5x4mm_Modem_Retaining_Screw_0_1"
+			(polyline
+				(pts
+					(xy -0.762 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+					(color 132 132 132 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+					(color 132 132 132 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 0.635)
+					(type default)
+					(color 72 72 72 1)
+				)
+				(fill
+					(type none)
 				)
 			)
 		)
@@ -5771,6 +5894,54 @@
 			)
 		)
 		(symbol "BM04B-GHS-TBT_1_0"
+			(polyline
+				(pts
+					(xy -5.08 7.62) (xy 5.08 7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -10.16) (xy -5.08 7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 7.62) (xy 5.08 -10.16)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -10.16) (xy -5.08 -10.16)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin passive line
 				(at -10.16 5.08 0)
 				(length 5.08)
@@ -5877,19 +6048,6 @@
 							(size 0 0)
 						)
 					)
-				)
-			)
-		)
-		(symbol "BM04B-GHS-TBT_1_1"
-			(rectangle
-				(start -5.08 7.62)
-				(end 5.08 -10.16)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -13669,9 +13827,9 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "Q"
-			(at 0 10.922 0)
+			(at 0 9.62 0)
 			(show_name no)
-			(do_not_autoplace yes)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13679,9 +13837,9 @@
 			)
 		)
 		(property "Value" "CSD19531Q5A"
-			(at 0 8.89 0)
+			(at 0 -9.62 0)
 			(show_name no)
-			(do_not_autoplace yes)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -13689,7 +13847,7 @@
 			)
 		)
 		(property "Footprint" "Phase2:Texas_DQJ0008A_VSONP-8"
-			(at 0 -11.43 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13700,7 +13858,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19531q5a.pdf"
-			(at -0.254 -13.716 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -13711,9 +13869,10 @@
 			)
 		)
 		(property "Description" "100 V N-channel MOSFET"
-			(at 0.254 -8.89 0)
+			(at 0 0 0)
 			(show_name no)
-			(do_not_autoplace yes)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1 1)
@@ -21256,6 +21415,54 @@
 			)
 		)
 		(symbol "MAX3485AEASA+_1_0"
+			(polyline
+				(pts
+					(xy -12.7 15.24) (xy 5.08 15.24)
+				)
+				(stroke
+					(width 0.41)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -12.7 -5.08) (xy -12.7 15.24)
+				)
+				(stroke
+					(width 0.41)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 15.24) (xy 5.08 -5.08)
+				)
+				(stroke
+					(width 0.41)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -5.08) (xy -12.7 -5.08)
+				)
+				(stroke
+					(width 0.41)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin output line
 				(at 10.16 5.08 180)
 				(length 5.08)
@@ -21398,19 +21605,6 @@
 							(size 1.524 1.524)
 						)
 					)
-				)
-			)
-		)
-		(symbol "MAX3485AEASA+_1_1"
-			(rectangle
-				(start -12.7 15.24)
-				(end 5.08 -5.08)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -34052,6 +34246,30 @@
 		(symbol "SM712.TCT_1_0"
 			(polyline
 				(pts
+					(xy -10.16 4.98) (xy -10.16 -10.26)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -10.16 4.98) (xy 10.16 4.98)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -4.45 1.1) (xy -5.085 1.735)
 				)
 				(stroke
@@ -34530,6 +34748,30 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy 10.16 -10.26) (xy -10.16 -10.26)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 -10.26) (xy 10.16 4.98)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin passive line
 				(at -12.7 0 0)
 				(length 2.54)
@@ -34582,19 +34824,6 @@
 							(size 1.524 1.524)
 						)
 					)
-				)
-			)
-		)
-		(symbol "SM712.TCT_1_1"
-			(rectangle
-				(start -10.16 5.08)
-				(end 10.16 -10.16)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -39080,50 +39309,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U601"
-			(at 0 24.638 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "LM76003QRNPRQ1"
-			(at 0 22.606 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "P4-Power-and-Functions-Aux-Board:Texas_RNP0030B_WQFN-30-1EP_4x6mm_P0.5mm_EP1.8x4.5mm_ThermalVias"
-			(at 0 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Flm76003"
-			(at 0 -27.178 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "500 kHz 5 V/3 A Synchronous Buck Regulator"
-			(at -0.254 -23.876 0)
+		(property "Reference" "U"
+			(at 0 23.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39132,7 +39319,17 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Texas Instruments"
+		(property "Value" "LM76003RNPR"
+			(at 0 -23.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Phase2:Texas_RNP0030B_WQFN-30-1EP_4x6mm_P0.5mm_EP1.8x4.5mm_ThermalVias"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39143,7 +39340,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM76003QRNPRQ1"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm76003.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39154,7 +39351,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2073028"
+		(property "Description" "500 kHz 5 V/3 A synchronous buck"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
