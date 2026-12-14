@@ -75,3 +75,10 @@ xcuserdata/
 .history/
 
 **/*-backups/*.zip
+*.g[bt][lsop]
+*.gm[0-9]
+*.g[0-9]
+*-drl_map.ps
+**/PCBWay Folder/**/*.csv
+**/Gerber Files/**/*.csv
+**/fabrication/**/*-pos.csv
