@@ -1,9 +1,0 @@
-{
-  "cmake.sourceDirectory": "${workspaceFolder}/sim",
-  "cmake.buildDirectory": "${workspaceFolder}/build",
-  "files.associations": {
-    "*.h": "c"
-  },
-  "debug.onTaskErrors": "abort",
-  "idf.currentSetup": "${env:HOME}/.espressif/v6.1/esp-idf"
-}
