@@ -1,0 +1,82 @@
+name: CodeQL
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '37 5 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    name: Analyze ${{ matrix.language }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [c-cpp, python, javascript-typescript, actions]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare Illustrator ExtendScript for the JavaScript extractor
+        if: matrix.language == 'javascript-typescript'
+        shell: python
+        run: |
+          from pathlib import Path
+          source = Path("basicrace1920x480 dash graphics/LVGL_Asset_Diagnostic.jsx")
+          if source.is_symlink():
+              raise RuntimeError("Expected a regular script")
+          # Preserve line numbers by commenting out the Illustrator directive.
+          with Path(str(source) + ".js").open("xb") as out:
+              out.write(source.read_bytes().replace(b"#target illustrator", b"//target illustrator", 1))
+
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: /language:${{ matrix.language }}
+          output: ${{ runner.temp }}/results
+          upload: never
+
+      - name: Map scan locations back to the original source files
+        shell: python
+        run: |
+          import json, os
+          from pathlib import Path
+          results = Path(os.environ["RUNNER_TEMP"]) / "results"
+          reports = list(results.rglob("*.sarif"))
+          if not reports:
+              raise RuntimeError("CodeQL produced no SARIF")
+          for path in reports:
+              report = json.loads(path.read_text())
+              def remap(obj):
+                  if isinstance(obj, list):
+                      for item in obj:
+                          remap(item)
+                  elif isinstance(obj, dict):
+                      uri = obj.get("uri", "")
+                      if isinstance(uri, str) and uri.endswith((".jsx.js",)):
+                          obj["uri"] = uri[:-3]
+                      for value in obj.values():
+                          remap(value)
+              remap(report)
+              path.write_text(json.dumps(report))
+
+      - uses: github/codeql-action/upload-sarif@v4
+        with:
+          sarif_file: ${{ runner.temp }}/results
+          category: /language:${{ matrix.language }}
