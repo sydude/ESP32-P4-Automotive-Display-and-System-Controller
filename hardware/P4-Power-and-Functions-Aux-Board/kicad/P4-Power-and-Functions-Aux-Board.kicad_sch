@@ -7250,6 +7250,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2760462"
+			(at 53.34 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b4572fb-6688-42b2-9cb7-e98564da62c8")
 		)
@@ -7435,6 +7446,17 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
+			(at 53.34 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC" "C2760462"
 			(at 53.34 134.62 0)
 			(hide yes)
 			(show_name no)
