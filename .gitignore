@@ -40,3 +40,7 @@ hardware/mechanical/vendor/Waveshare/ESP32-P4-NANO/ESP32-P4-NANO-20260331.svg
 *-backups/
 KiCad_Import_*.log
 .DS_Store
+
+# Supplier order records and spreadsheet samples
+**/PCBWay Folder/*.xls
+**/PCBWay Folder/*.xlsx
