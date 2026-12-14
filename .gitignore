@@ -25,3 +25,18 @@ hardware/mechanical/vendor/Waveshare/ESP32-P4-NANO/ESP32-P4-NANO-20260331.svg
 **/build-host/
 
 /firmware/.vscode/settings.json
+
+# Private exports, browser captures and local state
+*.webarchive
+*.har
+.env
+.env.*
+*.p12
+*.pfx
+*.key
+~*.lck
+~ai-*.tmp
+*.kicad_prl
+*-backups/
+KiCad_Import_*.log
+.DS_Store
